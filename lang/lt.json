@@ -49,7 +49,7 @@
   "tab_matcher": "Pirmasis - Paskutinis sutapymas",
   "tab_bulk": "Daugintinis CSV / JSON / SQL",
   "tab_username": "Vartotojo vardas / Alias",
-  "lbl_gender": "Gender Filter",
+  "lbl_gender": "Lytis",
   "g_any": "Kokias",
   "g_male": "Vyras",
   "g_female": "Moteris",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Kopijuoti Pilną Kartą",
   "btn_save_fav": "Išsaugoti į įrenginį",
   "privacy_sla": "100% kliento pateikimas — sintetiniai pavadinimai ir RFC-2606 @example.com el. paštai niekada nepasiekia serverio.",
-  "batch_title": "Greitas Pasirinkimas (Spauskite Kopijuoti, Kad Gautumėte Kaip Nors Vardą)"
+  "batch_title": "Greitas Pasirinkimas (Spauskite Kopijuoti, Kad Gautumėte Kaip Nors Vardą)",
+  "saved_title": "Išsaugoti asmenybės (šioje įrenginyje)"
 }

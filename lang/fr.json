@@ -47,7 +47,7 @@
   "a5": "Entrer la même chaîne de graine telle que qa-run-42 force notre générateur Mulberry32 à produire la même séquence de noms fictifs et d'emails à chaque exécution de test.",
   "tab_persona": "Persona & Genre",
   "tab_matcher": "Premier ↔ Second Matcher",
-  "tab_bulk": "Bulk CSV / JSON / SQL",
+  "tab_bulk": "CSV / JSON / SQL en vrac",
   "tab_username": "Alias / Nom d'utilisateur",
   "lbl_gender": "Filtre par Genre",
   "g_any": "Tout",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Copier Carte Complète",
   "btn_save_fav": "Enregistrer sur Appareil",
   "privacy_sla": "Exécution 100% côté client — noms synthétiques et emails RFC-2606 @example.com ne touchent aucun serveur.",
-  "batch_title": "Lot Rapide (Cliquez sur Copier pour Saisir n'importe quel Nom)"
+  "batch_title": "Lot Rapide (Cliquez sur Copier pour Saisir n'importe quel Nom)",
+  "saved_title": "Personnes sauvegardées (Sur cet appareil)"
 }

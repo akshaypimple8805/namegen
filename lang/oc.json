@@ -64,5 +64,6 @@
   "btn_copy_card": "Copiar Tarjeta Completa",
   "btn_save_fav": "Guardar en Dispositiu",
   "privacy_sla": "Execució del costat client — noms sintètics i emails RFC-2606 @example.com mai toquen cap servidor.",
-  "batch_title": "Llote Ràpid (Clicca Copiar per Agafar qualsevol Nom)"
+  "batch_title": "Llote Ràpid (Clicca Copiar per Agafar qualsevol Nom)",
+  "saved_title": "Saved Personas (On This Device)"
 }

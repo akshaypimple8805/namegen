@@ -4,7 +4,7 @@
   "kicker": "100% Gratis • Tidak Ada Signup • Pelacakan Server Nol",
   "h1": "Generator Nama Sunda & Palsu menurut Jenis Kelamin",
   "subtitle": "Hasilkan persona realistis Male, Female & Gender-Neutral di India, US, UK, Germany & 14+ wilayah—plus kecocokan suku nama dan ekspor CSV/JSON/SQL hingga 500 baris.",
-  "nav_home": "Home",
+  "nav_home": "Bumi",
   "nav_tools": "Alat Lain",
   "nav_guides": "Panduan",
   "nav_contact": "Kontak",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Copy Full Card",
   "btn_save_fav": "Save to Device",
   "privacy_sla": "100% eksekusi sisi klien — nama sintetis dan email RFC-2606 @example.com never touch any server.",
-  "batch_title": "(Click Copy to Grab Any Name)"
+  "batch_title": "(Click Copy to Grab Any Name)",
+  "saved_title": "Saved Personas (On This Device)"
 }

@@ -46,9 +46,9 @@
   "q5": "Як Seed Lock допомає інженерам QA?",
   "a5": "Введення однакового рядка-семіну, наприклад qa-run-42, змушує нашого Mulberry32 генерATOR виводити саму послідовність вигадджених імен та email на кожному тестовому запуску.",
   "tab_persona": "Персона & Стаття",
-  "tab_matcher": "First ↔ Last Matcher",
-  "tab_bulk": "Bulk CSV / JSON / SQL",
-  "tab_username": "Username / Alias",
+  "tab_matcher": "Перший ↔ Останній Матчер",
+  "tab_bulk": "Бульк CSV / JSON / SQL",
+  "tab_username": "Користувач / Аліас",
   "lbl_gender": "Фільтр за статтю",
   "g_any": "Люба",
   "g_male": "Чоловік",
@@ -56,7 +56,7 @@
   "g_unisex": "Нейтральна за статтю",
   "lbl_region": "Країна / Походження",
   "lbl_subregion": "Індійський регіон",
-  "lbl_vibe": "Unisex Vibe",
+  "lbl_vibe": "Унісекс Віб",
   "lbl_seed": "Seed Lock (Опціонально)",
   "lbl_fixed_last": "Закріпити прізвище (Опціонально)",
   "lbl_email_fmt": "Стиль безпечного тестового email",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Копіювати повну картку",
   "btn_save_fav": "Зберегти на пристрій",
   "privacy_sla": "100% виконання на стороні клієнта — синтетичні імена та email RFC-2606 @example.com ніколи не dotікають будь-якого сервера.",
-  "batch_title": "Швидкий пакет (Натисніть Copy, щоб Grab Any Name)"
+  "batch_title": "Швидкий пакет (Натисніть Copy, щоб Grab Any Name)",
+  "saved_title": "Збережені Персони (На Цьому Пристрої)"
 }

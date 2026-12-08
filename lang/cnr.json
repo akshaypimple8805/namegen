@@ -64,5 +64,6 @@
   "btn_copy_card": "Kopiraj celu karticu",
   "btn_save_fav": "Spremi na uređaj",
   "privacy_sla": "100% klijentska eksekucija — sintetična imena i RFC-2606 @example.com emailovi nikada ne dodiru server.",
-  "batch_title": "Brza Grupa (Kliknite Copy da uzmete bilo koji naziv)"
+  "batch_title": "Brza Grupa (Kliknite Copy da uzmete bilo koji naziv)",
+  "saved_title": "Saved Personas (On This Device)"
 }

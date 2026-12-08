@@ -53,16 +53,17 @@
   "g_any": "Mõni",
   "g_male": "Mees",
   "g_female": "Naine",
-  "g_unisex": "Unisex",
+  "g_unisex": "Vaba",
   "lbl_region": "Riik / Sünniorigin",
   "lbl_subregion": "India Alapiirkond",
-  "lbl_vibe": "Unisex Vibe",
+  "lbl_vibe": "Vaba vibe",
   "lbl_seed": "Seed Lock (Valikuline)",
   "lbl_fixed_last": "Lock Perenimi (Valikuline)",
   "lbl_email_fmt": "Turvaline Test Emaili Stiil",
-  "btn_generate": "Generate New Persona",
-  "btn_copy_card": "Copy Full Card",
-  "btn_save_fav": "Save to Device",
+  "btn_generate": "Uus isiklikus ülesanne genereeri",
+  "btn_copy_card": "Kopiraadi kopeerimine",
+  "btn_save_fav": "Salvesta seadmele",
   "privacy_sla": "100% client-side execution — synthetic names and RFC-2606 @example.com emaili ei koskesta mingit serverit.",
-  "batch_title": "Kiire Batch (Klõpsa Copy, et Väljuta Igavus Nimi)"
+  "batch_title": "Kiire Batch (Klõpsa Copy, et Väljuta Igavus Nimi)",
+  "saved_title": "Salvestatud isikud (selle seadme)"
 }

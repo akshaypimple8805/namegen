@@ -64,5 +64,6 @@
   "btn_copy_card": "Kopírovat plnou kartu",
   "btn_save_fav": "Uložit na zařízení",
   "privacy_sla": "100% provádění na straně klienta – syntetická jména a e-mailová adresa RFC-2606 nikdy neprocházejí žádným serverem.",
-  "batch_title": "Rychlá dávka (Klepněte na Kopírovat pro jakékoli jméno)"
+  "batch_title": "Rychlá dávka (Klepněte na Kopírovat pro jakékoli jméno)",
+  "saved_title": "Uložené osobnosti (na tomto zařízení)"
 }

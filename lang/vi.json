@@ -48,7 +48,7 @@
   "tab_persona": "Nhân vật & Giới tính",
   "tab_matcher": "First ↔ Last Matcher",
   "tab_bulk": "CSV / JSON / SQL hàng loạt",
-  "tab_username": "Username / Alias",
+  "tab_username": "Tên đăng nhập / Alias",
   "lbl_gender": "Lọc giới tính",
   "g_any": "Bất kỳ",
   "g_male": "Nam",
@@ -60,9 +60,10 @@
   "lbl_seed": "Seed Lock (Tùy chọn)",
   "lbl_fixed_last": "Khóa Họ (Tùy chọn)",
   "lbl_email_fmt": "Phong cách Email Test An toàn",
-  "btn_generate": "Generate New Persona",
-  "btn_copy_card": "Copy Full Card",
+  "btn_generate": "Tạo Nhân Vật Mới",
+  "btn_copy_card": "Sao Chép Toàn Bộ Thẻ",
   "btn_save_fav": "Lưu vào Thiết bị",
   "privacy_sla": "Thực thi 100% cục bộ — Tên giả và email RFC-2606 @example.com bao giờ cũng không chạm đến bất kỳ server nào.",
-  "batch_title": "Quick Batch (Nhấn Copy để Lấy Tên Bất kỳ)"
+  "batch_title": "Quick Batch (Nhấn Copy để Lấy Tên Bất kỳ)",
+  "saved_title": "Nhân Vật Đã Lưu (Trên Thiết Bị Này)"
 }

@@ -47,10 +47,10 @@
   "a5": "Memasukkan string seed yang sama seperti qa-run-42 memaksa pembangkit Mulberry32 kita menghasilkan urutan nama dan emal mock yang sama pada setiap kali ujian berjalan.",
   "tab_persona": "Persona & Jantina",
   "tab_matcher": "Pertama ↔ Terakhir Matcher",
-  "tab_bulk": "Bulk CSV / JSON / SQL",
-  "tab_username": "Username / Alias",
+  "tab_bulk": "CSV / JSON / SQL Kumpulan",
+  "tab_username": "Nama Pengguna / Alias",
   "lbl_gender": "Pemilahan Jantina",
-  "g_any": "Any",
+  "g_any": "Semua",
   "g_male": "Lelaki",
   "g_female": "Perempuan",
   "g_unisex": "Unisex",
@@ -60,9 +60,10 @@
   "lbl_seed": "Seed Lock (Opsional)",
   "lbl_fixed_last": "Kunci Nama keluarga (Opsional)",
   "lbl_email_fmt": "Gaya Emel Ujian Selamat",
-  "btn_generate": "Generate New Persona",
-  "btn_copy_card": "Copy Full Card",
-  "btn_save_fav": "Save to Device",
+  "btn_generate": "Buat Persona Baru",
+  "btn_copy_card": "Salin Kartu Lengkap",
+  "btn_save_fav": "Simpan ke Peranti",
   "privacy_sla": "100% pelaksanaan sisi pelanggan — nama sintetik dan emel RFC-2606 @example.com sentiasa tidak sentuh server manapun.",
-  "batch_title": "Kumpulan Cepat (Klik Copy untuk Mengambil Mana-mana Nama)"
+  "batch_title": "Kumpulan Cepat (Klik Copy untuk Mengambil Mana-mana Nama)",
+  "saved_title": "Persona Disimpan (Di Peranti Ini)"
 }

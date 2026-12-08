@@ -22,7 +22,7 @@
   "f1_p": "بسیار به سرعت بین Persona Cards, First-Last Syllable Matcher, Bulk CSV/JSON/SQL Studio, و Handle Forge переключайте.",
   "f2_t": "Multiply32 Seed Reproducibility",
   "f2_p": "هرچند seed textual or number so your automated Selenium, Playwright, or Cypress tests generate identical mock users.",
-  "f3_t": "Indian & Global Sub-Regions",
+  "f3_t": "هند و مناطق فرعی جهانی",
   "f3_p": "India را به North, West, South, و East فیلتر کنید alongside US, UK, Germany, Canada, Japan, Korea, Brazil, and Arabic pools.",
   "f4_t": "۱۰۰٪ سرعت کلاینت",
   "f4_p": "در کمتر از دو ثانیه بارگذاری با lateny backend صفر و از طریق Service Worker caching آفلاین کار می‌کند.",
@@ -48,7 +48,7 @@
   "tab_persona": "شخصیت و جنسیت",
   "tab_matcher": "هم‌زن‌کننده اول ↔ اخر",
   "tab_bulk": "CSV / JSON / SQL دسته‌ای",
-  "tab_username": "Username / Alias",
+  "tab_username": "اسم کاربری / pseudonym",
   "lbl_gender": "فیلتر جنسیت",
   "g_any": "هر",
   "g_male": "مرد",
@@ -64,5 +64,6 @@
   "btn_copy_card": "کپی کارت کامل",
   "btn_save_fav": "ذخیره در دستگاه",
   "privacy_sla": "اجرای 100% سمت کلient — نام‌های synthesized و ایمیل‌های @example.com هرگز به هیچ سرور دسترسی پیدا نمی‌کنند.",
-  "batch_title": "دسته سریع (کلیک روی Copy برای دریافت هر نام)"
+  "batch_title": "دسته سریع (کلیک روی Copy برای دریافت هر نام)",
+  "saved_title": "شخصیات ذخیره شده (در این دستگاه)"
 }

@@ -47,7 +47,7 @@
   "a5": "qa-run-42와 같은 동일한 Seed 문자열을 입력하면 Mulberry32 생성기가 모든 테스트 실행에서 동일한 가명 및 이메일 시퀀스를 출력하도록 강제합니다.",
   "tab_persona": "페르소나 및 성별",
   "tab_matcher": "First ↔ Last 매처",
-  "tab_bulk": "Bulk CSV / JSON / SQL",
+  "tab_bulk": "일괄 CSV / JSON / SQL",
   "tab_username": "별명 / 별명",
   "lbl_gender": "성별 필터",
   "g_any": "전체",
@@ -64,5 +64,6 @@
   "btn_copy_card": "전체 카피",
   "btn_save_fav": "장치에 저장",
   "privacy_sla": "100% 클라이언-side 실행 — 가명 및 RFC-2606 @example.com 이메일은 어떠한 서버에도 전송되지 않습니다.",
-  "batch_title": "빠른 배치 (복사하여 원하는 이름 가져오기)"
+  "batch_title": "빠른 배치 (복사하여 원하는 이름 가져오기)",
+  "saved_title": "저장된 페르소나 (이 디바이스)"
 }

@@ -1,13 +1,13 @@
 {
   "title": "NameGen — Generador de Nombres Aleatorios y Falsos por Género (Gratis)",
-  "description": "Generate random Male, Female & Gender-Neutral fake names across 18+ countries with RFC-2606 safe emails, first-last syllable matching & CSV/JSON/SQL export.",
+  "description": "Mallku runa, Jach'a Jach'a & Jach'a Jach'a Wallanakuna 18+ pampas runasunchikun kachkani RFC-2606 p'asanku chawpi emails, kaywa-syllable matching & CSV/JSON/SQL k'uxlla.",
   "kicker": "100% Free • No Signup • Zero Server Tracking",
   "h1": "Generador Gratuito de Nombres Aleatorios y Falsos por Género",
-  "subtitle": "Generate realistic Male, Female & Gender-Neutral personas across India, US, UK, Germany & 14+ regions—plus syllable name matching and 500-row CSV/JSON/SQL QA exports.",
-  "nav_home": "Home",
-  "nav_tools": "Other Tools",
-  "nav_guides": "Guides",
-  "nav_contact": "Contact",
+  "subtitle": "Runa Jach'a Jach'a, Jach'a Jach'a Wallanakuna India, US, UK, Germany & 14+ pampas runasunchikun kachkani kaywa-syllable matching & 500-row CSV/JSON/SQL QA k'uxlla.",
+  "nav_home": "Wasi",
+  "nav_tools": "Qhapaq Simi",
+  "nav_guides": "Llank'aykuna",
+  "nav_contact": "Kuspiy",
   "intro": "NameGen es un generador gratuito de nombres aleatorios e identidades falsas por género, ejecutado completamente en el navegador. Está diseñado para ingenieros de QA de software, diseñadores UX, escritores y visitantes preocupados por la privacidad. Cada nombre, correo electrónico @example.com con dominio seguro RFC-2606, patrón de teléfono de prueba y exportación en masa se ejecuta 100% localmente en su navegador sin almacenar datos en ningún servidor.",
   "guide_h2": "Guía Completa para Generación de Nombres Aleatorios, Filtrado por Género y Pruebas QA Seguras",
   "guide_capsule": "Respuesta Directa: Elija Masculino, Femenino o No Binario, seleccione su país o región india y pulse Generar para crear personas de prueba realistas o hasta 500 registros CSV, JSON y SQL sin conexión—con almacenamiento cero en servidor y dominios de prueba seguros estrictos RFC-2606.",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Copiar Tarjeta Completa",
   "btn_save_fav": "Guardar en Dispositivo",
   "privacy_sla": "Ejecución del lado del cliente al 100% — nombres sintéticos y correos @example.com RFC-2606 nunca tocan ningún servidor.",
-  "batch_title": "(Haz clic en Copiar para Obtener Cualquier Nombre)"
+  "batch_title": "(Haz clic en Copiar para Obtener Cualquier Nombre)",
+  "saved_title": "Simpan Killa (Ñuqanchik Waranqa)"
 }

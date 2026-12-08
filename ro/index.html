@@ -138,7 +138,7 @@
       <nav class="main-nav" aria-label="Primary navigation">
         <a href="/" aria-current="page">Acasă</a>
         <a href="/tools/">Alte Instrumente</a>
-        <a href="/#semantic-guide">Guides</a>
+        <a href="/#semantic-guide">Ghiduri</a>
         <a href="/contact/">Contact</a>
       </nav>
       <div class="topbar-controls">
@@ -162,7 +162,7 @@
     <div id="mobileDrawer" class="mobile-drawer" hidden>
       <a href="/">Acasă</a>
       <a href="/tools/">Alte Instrumente</a>
-      <a href="/#semantic-guide">Guides</a>
+      <a href="/#semantic-guide">Ghiduri</a>
       <a href="/contact/">Contact</a>
     </div>
   </header>
@@ -186,7 +186,7 @@
       <div class="mode-tabs" role="tablist" aria-label="Generator modes">
         <button type="button" class="mode-tab active" data-mode="persona" role="tab">Persoană &amp; Gen</button>
         <button type="button" class="mode-tab" data-mode="matcher" role="tab">Prenume ↔ Nume de familie</button>
-        <button type="button" class="mode-tab" data-mode="bulk" role="tab">Bulk CSV / JSON / SQL</button>
+        <button type="button" class="mode-tab" data-mode="bulk" role="tab">CSV / JSON / SQL în masă</button>
         <button type="button" class="mode-tab" data-mode="username" role="tab">Username / Alias</button>
       </div>
 
@@ -194,9 +194,9 @@
         <div class="control-group">
           <label>Filtru Gen</label>
           <div class="seg-group" role="group" aria-label="Gender selector">
-            <button type="button" class="seg-btn active" data-gender="any">Any</button>
-            <button type="button" class="seg-btn" data-gender="male">Male</button>
-            <button type="button" class="seg-btn" data-gender="female">Female</button>
+            <button type="button" class="seg-btn active" data-gender="any">Orice</button>
+            <button type="button" class="seg-btn" data-gender="male">Băiat</button>
+            <button type="button" class="seg-btn" data-gender="female">Femeie</button>
             <button type="button" class="seg-btn" data-gender="unisex">Unisex</button>
           </div>
         </div>
@@ -235,7 +235,7 @@
           </select>
         </div>
         <div id="unisexVibeWrap" class="control-group" hidden>
-          <label for="unisexVibeSelect">Unisex Vibe</label>
+          <label for="unisexVibeSelect">Vibe Unisex</label>
           <select id="unisexVibeSelect">
             <option value="all">All Styles</option>
             <option value="Nature">Nature &amp; Earth</option>
@@ -245,7 +245,7 @@
           </select>
         </div>
         <div class="control-group">
-          <label for="seedInput">Seed Lock (Optional)</label>
+          <label for="seedInput">Cheie de Semnătură (Optional)</label>
           <input id="seedInput" type="text" placeholder="e.g. qa-run-42">
         </div>
         <div class="control-group">
@@ -266,7 +266,7 @@
       <div id="personaPanel">
         <div class="action-bar">
           <button id="generateBtn" type="button" class="btn btn-primary">Generează Noua Persoană</button>
-          <button id="copyCardBtn" type="button" class="btn btn-secondary">Copy Full Card</button>
+          <button id="copyCardBtn" type="button" class="btn btn-secondary">Copie Card Complet</button>
           <button id="saveFavBtn" type="button" class="btn btn-outline">Salvează pe Dispositiv</button>
           <span id="actionToast" class="toast-inline" hidden role="status"></span>
         </div>
@@ -375,7 +375,7 @@
 
     <section class="panel-card" aria-label="Saved Personas on This Device">
       <div class="panel-header">
-        <h2>Saved Personas (On This Device)</h2>
+        <h2>Persoane Salvate (Pe Acest Dispositiv)</h2>
         <button id="clearFavBtn" type="button" class="btn-text" hidden>Clear All</button>
       </div>
       <div id="savedFavList" class="history-list"></div>

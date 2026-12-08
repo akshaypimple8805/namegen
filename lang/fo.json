@@ -1,6 +1,6 @@
 {
   "title": "NameGen — Rætt og Falsk Navngivari eftir kyni (Fri)",
-  "description": "Generate random Male, Female & Gender-Neutral fake names across 18+ countries with RFC-2606 safe emails, first-last syllable matching & CSV/JSON/SQL export.",
+  "description": "Breyða til handvirki Mann, Kvinna & Kynlætt nafn í 18+ landi við RFC-2606 tryggja netfang @example.com, fyrri- síðisyllabus match og CSV/JSON/SQL útflutning.",
   "kicker": "100% Free • No Signup • Zero Server Tracking",
   "h1": "Fri Rætt og Falsk Navngivari eftir kyni",
   "subtitle": "Generate realistic Male, Female & Gender-Neutral personas across India, US, UK, Germany & 14+ regions—plus syllable name matching and 500-row CSV/JSON/SQL export.",
@@ -13,7 +13,7 @@
   "guide_capsule": "Direkt Svar: Velg Male, Female e Gender-Neutral, velja eitt land eeller indisk underregion e trykk Generate for at skapa realistiska testpersonur e opp til 500 CSV, JSON e SQL uppføningar offline—meir ingen serverlagring e strikke RFC-2606 tryggja domain.",
   "sec1_h3": "1. Kjønnsbalansert & Ikke-binært Namngivning",
   "sec1_p": "Eldri generators låy kvar i binære antakingar e brutt form. NameGen splittar verifiserte regionalar arrayar i Male, Female e Gender-Neutral poolar, leyndig byttande mellom tradisjonelle namn, moderne etternavn e utvalda unisex alias.",
-  "sec2_h3": "2. First ↔ Last Name Syllable Balancing Formula",
+  "sec2_h3": "2. Fyrri ↔ Síðir Nafn Syllable Balancing Formula",
   "sec2_p": "Kort ein-syllabare etternavn som Smith e Sen lyder smøðrum med lengre 2–3 syllabar fornamn som Alexander Smith. Lange 3+ syllabare family namn som Deshmukh passar best med krispy 1–2 syllabar givna namn undan undan same ending e starting konsonantar.",
   "sec3_h3": "3. Trygg Syntetisk Data Standard (RFC 2606 & Anti-Fraud)",
   "sec3_p": "Víttaka realingarins persónalna upplýsingar í staging-databaser brúka GDPR og persónuverndarlögum. NameGen útgiver strikt @example.com, @example.org, og bóknað 555 eða 90000 test númerablokk svo að ingen kerfi til eiga email eða SMS inni gæti tekið við rætt mann.",
@@ -63,6 +63,7 @@
   "btn_generate": "Generer Ný Persona",
   "btn_copy_card": "Kopier Heilt Kort",
   "btn_save_fav": "Spara til Støð",
-  "privacy_sla": "100% client-side execution — synthetic names and RFC-2606 @example.com emails never touch any server.",
-  "batch_title": "Quick Batch (Click Copy to Grab Any Name)"
+  "privacy_sla": "100% klientsíðuleiðrétting — synnaðar nafn og RFC-2606 @example.com netfang eru aldir klædd á vél.",
+  "batch_title": "Rask Batch (Smelli \"Copy\" til að gera fastan efni)",
+  "saved_title": "Søvd Personur (Pá Vara Vél)"
 }

@@ -46,7 +46,7 @@
   "q5": "Wie hilft Seed Lock QA-Engineern?",
   "a5": "Eingabe derselben Seed-Zeichenfolge wie qa-run-42 zwingt unseren Mulberry32 Generator, dieselbe Sequenz an Mock-Namen und E-Mails bei jedem Testlauf auszugeben.",
   "tab_persona": "Persona & Geschlecht",
-  "tab_matcher": "First ↔ Last Matcher",
+  "tab_matcher": "Erster ↔ Letzter Matcher",
   "tab_bulk": "Bulk CSV / JSON / SQL",
   "tab_username": "Benutzername / Alias",
   "lbl_gender": "Geschlechter-Filter",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Vollständige Karte kopieren",
   "btn_save_fav": "Auf Gerät speichern",
   "privacy_sla": "100% client-seitige Ausführung – synthetische Namen und RFC-2606 @example.com E-Mails berühren keinen Server.",
-  "batch_title": "Schnelles Batch (Klicke auf Kopie, um jeden Namen zu greifen)"
+  "batch_title": "Schnelles Batch (Klicke auf Kopie, um jeden Namen zu greifen)",
+  "saved_title": "Gespeicherte Personas (Auf diesem Gerät)"
 }

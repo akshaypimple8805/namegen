@@ -47,13 +47,13 @@
   "a5": "Ingresar la misma cadena de semilla, como qa-run-42, obliga a nuestro generador Mulberry32 a output la misma secuencia de nombres y correos mock en cada ejecución de prueba.",
   "tab_persona": "Persona & Género",
   "tab_matcher": "Emparejador Primera ↔ Apellido",
-  "tab_bulk": "Bulk CSV / JSON / SQL",
+  "tab_bulk": "CSV / JSON / SQL masivo",
   "tab_username": "Usuario / Alias",
   "lbl_gender": "Filtro de Género",
   "g_any": "Cualquiera",
   "g_male": "Masculino",
   "g_female": "Femenino",
-  "g_unisex": "Unisex",
+  "g_unisex": "No binario",
   "lbl_region": "País / Origen",
   "lbl_subregion": "Región India",
   "lbl_vibe": "Ambiente Unisex",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Copiar Tarjeta Completa",
   "btn_save_fav": "Guardar en Dispositivo",
   "privacy_sla": "Ejecución 100% del lado del cliente — Nombres sintéticos y correos electrónicos RFC-2606 @example.com nunca tocan ningún servidor.",
-  "batch_title": "Lote Rápido (Clic en Copiar para Capturar Cualquier Nombre)"
+  "batch_title": "Lote Rápido (Clic en Copiar para Capturar Cualquier Nombre)",
+  "saved_title": "Personas guardadas (en este dispositivo)"
 }

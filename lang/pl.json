@@ -64,5 +64,6 @@
   "btn_copy_card": "Kopiuj Pełną Kartę",
   "btn_save_fav": "Zapisz na Urządzeniu",
   "privacy_sla": "100% wykonanie po stronie klienta — fikcyjne imiona i adresy e-mail RFC-2606 nigdy nie trafiają na żaden serwer.",
-  "batch_title": "Szybki Partia (Kliknij Copy, aby Pobrać Każde Imię)"
+  "batch_title": "Szybki Partia (Kliknij Copy, aby Pobrać Każde Imię)",
+  "saved_title": "Zapisane Personas (To Urządzenie)"
 }

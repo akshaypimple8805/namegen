@@ -1,5 +1,5 @@
 {
-  "title": "NameGen — Random & Fake Name Generator by Gender (Free)",
+  "title": "NameGen — Slumpmässig & Fiktiv Namngenerator efter Kön (Gratis)",
   "description": "Generera slumpade manliga, kvinnliga och könsneutra falska namn över 18+ länder med RFC-2606-säkra e-postadresser, första-sista stavmönster och CSV/JSON/SQL-export.",
   "kicker": "100% Gratis • Inget registrering • Noll server-spårning",
   "h1": "Gratis slumpmässig och falsk namngenerator efter kön",
@@ -53,7 +53,7 @@
   "g_any": "Välj",
   "g_male": "Man",
   "g_female": "Kvinna",
-  "g_unisex": "Unisex",
+  "g_unisex": "Oönskad",
   "lbl_region": "Land / Ursprung",
   "lbl_subregion": "Indienregion",
   "lbl_vibe": "Unisex-stämning",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Kopiera hel kort",
   "btn_save_fav": "Spara till enhet",
   "privacy_sla": "100% klientsidsexekvering — syntetiska namn och RFC-2606 @example.com-e-post aldrig berör någon server.",
-  "batch_title": "Snabbatch (Klicka på Kopiera för att hämta vilket namn som helst)"
+  "batch_title": "Snabbatch (Klicka på Kopiera för att hämta vilket namn som helst)",
+  "saved_title": "Sparade Personor (På Denna Enhet)"
 }

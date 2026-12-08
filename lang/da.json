@@ -1,5 +1,5 @@
 {
-  "title": "NameGen — Random & Fake Name Generator by Gender (Free)",
+  "title": "NameGen — Random & Fake Navn Generator efter Købøn (Gratis)",
   "description": "Generer tilfældige Mandlige, Kvindelige & Kønsløse fake navne på 18+ lande med RFC-2606 sikre emails, første-sidste stavemønster og CSV/JSON/SQL eksport.",
   "kicker": "100% Gratis • Ingen Tilmelding • Ingen Server-sporing",
   "h1": "Gratis Random & Fake Name Generator by Gender",
@@ -53,10 +53,10 @@
   "g_any": "Hvilken som helst",
   "g_male": "Mand",
   "g_female": "Kvinde",
-  "g_unisex": "Unisex",
+  "g_unisex": "Kønsløs",
   "lbl_region": "Land / Oprindelse",
   "lbl_subregion": "India Region",
-  "lbl_vibe": "Unisex Vibe",
+  "lbl_vibe": "Kønsløs Stemning",
   "lbl_seed": "Seed Lock (Valgfri)",
   "lbl_fixed_last": "Lås Efternavn (Valgfri)",
   "lbl_email_fmt": "Sikker Test Email Stil",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Kopi Fuldt Kort",
   "btn_save_fav": "Gem til Enhed",
   "privacy_sla": "100% klientside eksekvering — syntetiske navne og RFC-2606 @example.com emails berører aldrig nogen server.",
-  "batch_title": "Hurtig Batch (Klik Kopi for at Hente Ethvert Navn)"
+  "batch_title": "Hurtig Batch (Klik Kopi for at Hente Ethvert Navn)",
+  "saved_title": "Gemte Personer (På Denne Enhed)"
 }

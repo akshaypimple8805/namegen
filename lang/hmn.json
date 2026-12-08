@@ -64,5 +64,6 @@
   "btn_copy_card": "Copy Full Card",
   "btn_save_fav": "Save to Device",
   "privacy_sla": "100% client-side execution — synthetic names and RFC-2606 @example.com emails never touch any server.",
-  "batch_title": "Quick Batch (Click Copy to Grab Any Name)"
+  "batch_title": "Quick Batch (Click Copy to Grab Any Name)",
+  "saved_title": "Tus Hmoob Teb Chaws (Ntawd Txoj Kev Teb Chaws)"
 }

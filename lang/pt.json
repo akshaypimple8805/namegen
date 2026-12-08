@@ -47,8 +47,8 @@
   "a5": "Digite a mesma string de semente, como qa-run-42, para forçar nosso gerador Mulberry32 a outputar a mesma sequência exata de nomes mock e e-mails em cada execução de teste.",
   "tab_persona": "Persona & Gênero",
   "tab_matcher": "Primeiro ↔ Último Matcher",
-  "tab_bulk": "Bulk CSV / JSON / SQL",
-  "tab_username": "Username / Alias",
+  "tab_bulk": "CSV / JSON / SQL em Massa",
+  "tab_username": "Nome de Usuário / Alias",
   "lbl_gender": "Filtro de Gênero",
   "g_any": "Qualquer",
   "g_male": "Masculino",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Copiar Cartão Completo",
   "btn_save_fav": "Salvar no Dispositivo",
   "privacy_sla": "100% execução do lado do cliente — nomes sintéticos e e-mails RFC-2606 @example.com nunca tocam em nenhum servidor.",
-  "batch_title": "Lote Rápido (Clique em Copiar para Pegar Qualquer Nome)"
+  "batch_title": "Lote Rápido (Clique em Copiar para Pegar Qualquer Nome)",
+  "saved_title": "Personas Salvas (Neste Dispositivo)"
 }

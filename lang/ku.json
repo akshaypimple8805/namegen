@@ -45,11 +45,11 @@
   "a4": "No. Har email jînamkirin li gund domainekan reserved li IANA (@example.com, @example.org, @example.net) bikevine. NameGen kartî kredi live, real SSNs û government IDs nekre.",
   "q5": "Chawg Seed Lock QA engineersê qawam bû?",
   "a5": "Seed string têkildin ku ku ku ku ku ku ku ku ku ku ku ku qa-run-42 bikevine Bike generator Mulberry32 di navê testekê bikevine bibike bibike bibike bibike bibike bibike bibike bibike bibike bibike bibike bibike bibike bibike bibikebibikebibikebibikebibikebibikebibikebibikebibikebibikebibikebibikebibikebibikebibikebibikebibikebi.",
-  "tab_persona": "Persona & Gender",
-  "tab_matcher": "First ↔ Last Matcher",
-  "tab_bulk": "Bulk CSV / JSON / SQL",
-  "tab_username": "Username / Alias",
-  "lbl_gender": "Gender Filter",
+  "tab_persona": "Persoana û Cîhan",
+  "tab_matcher": "Mêrêkê Nû → Pêşveç",
+  "tab_bulk": "CSV / JSON / SQL Bêlkeve",
+  "tab_username": "Navnetevin / Alias",
+  "lbl_gender": "Filtrê Gender",
   "g_any": "هەموو",
   "g_male": "مەردە",
   "g_female": "زنە",
@@ -61,8 +61,9 @@
   "lbl_fixed_last": "بەکارهێنەر ناوچوون (اختیاری)",
   "lbl_email_fmt": "شیواری پستی Test",
   "btn_generate": "هەڵبژاردن نووی",
-  "btn_copy_card": "Copy Full Card",
+  "btn_copy_card": "Kardekê Pêşî",
   "btn_save_fav": "پاشکەوتی بکراوە",
   "privacy_sla": "١٠٠٪ کارکردی لای ئه‌وه‌له‌وه‌وه‌وه‌وه‌وه‌وه‌وه - ناوی کاتی و ئیمېڵی RFC-2606 @example.com هیچ کێشایی ناکات.",
-  "batch_title": "(هیزم) زانیاریyek (Copy بکراو بگرن)"
+  "batch_title": "(هیزم) زانیاریyek (Copy بکراو بگرن)",
+  "saved_title": "Persoanên Pêşî (Li Dîtin)"
 }

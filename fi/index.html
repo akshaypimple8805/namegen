@@ -185,7 +185,7 @@
     <section id="namegenStudio" class="studio-card" aria-label="Random and Fake Name Generator Tool">
       <div class="mode-tabs" role="tablist" aria-label="Generator modes">
         <button type="button" class="mode-tab active" data-mode="persona" role="tab">Henkilö &amp; Sukupuoli</button>
-        <button type="button" class="mode-tab" data-mode="matcher" role="tab">First ↔ Last Matcher</button>
+        <button type="button" class="mode-tab" data-mode="matcher" role="tab">Ensimmäinen ↔ Sukunimi -ottelu</button>
         <button type="button" class="mode-tab" data-mode="bulk" role="tab">Massavienti CSV / JSON / SQL</button>
         <button type="button" class="mode-tab" data-mode="username" role="tab">Käyttäjänimi / Alias</button>
       </div>
@@ -195,9 +195,9 @@
           <label>Sukupuoli-suodatin</label>
           <div class="seg-group" role="group" aria-label="Gender selector">
             <button type="button" class="seg-btn active" data-gender="any">Mikä tahansa</button>
-            <button type="button" class="seg-btn" data-gender="male">Male</button>
-            <button type="button" class="seg-btn" data-gender="female">Female</button>
-            <button type="button" class="seg-btn" data-gender="unisex">Unisex</button>
+            <button type="button" class="seg-btn" data-gender="male">Mies</button>
+            <button type="button" class="seg-btn" data-gender="female">Nainen</button>
+            <button type="button" class="seg-btn" data-gender="unisex">Sukupuolittamaton</button>
           </div>
         </div>
         <div class="control-group">
@@ -235,7 +235,7 @@
           </select>
         </div>
         <div id="unisexVibeWrap" class="control-group" hidden>
-          <label for="unisexVibeSelect">Unisex Vibe</label>
+          <label for="unisexVibeSelect">Sukupuolittamaton tunnelma</label>
           <select id="unisexVibeSelect">
             <option value="all">All Styles</option>
             <option value="Nature">Nature &amp; Earth</option>
@@ -265,12 +265,12 @@
       <!-- Mode 1: Persona -->
       <div id="personaPanel">
         <div class="action-bar">
-          <button id="generateBtn" type="button" class="btn btn-primary">Generate New Persona</button>
-          <button id="copyCardBtn" type="button" class="btn btn-secondary">Copy Full Card</button>
-          <button id="saveFavBtn" type="button" class="btn btn-outline">Save to Device</button>
+          <button id="generateBtn" type="button" class="btn btn-primary">Luo uusi henkilökohtainen kuvaus</button>
+          <button id="copyCardBtn" type="button" class="btn btn-secondary">Kopioi koko kortti</button>
+          <button id="saveFavBtn" type="button" class="btn btn-outline">Tallenna laitteelle</button>
           <span id="actionToast" class="toast-inline" hidden role="status"></span>
         </div>
-        <p class="privacy-sla">100% client-side execution — synthetic names and RFC-2606 @example.com emails never touch any server.</p>
+        <p class="privacy-sla">100% asiakepuolinen suoritus — synteettiset nimet ja RFC-2606 @example.com sähköpostit eivät koskaan koske palvelinta.</p>
 
         <div class="persona-box">
           <div class="persona-head">
@@ -375,7 +375,7 @@
 
     <section class="panel-card" aria-label="Saved Personas on This Device">
       <div class="panel-header">
-        <h2>Saved Personas (On This Device)</h2>
+        <h2>Tallennetut kuvaukset (Tässä laitteessa)</h2>
         <button id="clearFavBtn" type="button" class="btn-text" hidden>Clear All</button>
       </div>
       <div id="savedFavList" class="history-list"></div>
@@ -393,7 +393,7 @@
         <h3>1. Sukupuolivälttämätön &amp; Non-Binary Nimeämisvaihtoehdot</h3>
         <p>Vanhemmat generointityökalut lukitsivat sinut binaarisiin oletuksiin tai viallisiin lomakkeisiin. NameGen jakaa varmistetut alueelliset taulukot Male, Female ja Gender-Neutral -pinoihin, jolloin voit vaihtaa perinteisten nimien, modernien sukunimien ja kuratoitujen unisex-aliasien välillä helposti.</p>
 
-        <h3>2. First ↔ Last Name Syllable Balancing Formula</h3>
+        <h3>2. Ensimmäinen ↔ Sukunimi Sävelkarttauskaava</h3>
         <p>Lyhyt 1-tavuinen sukunimi kuten Smith tai Sen kuulostaa sujuvalta pidempien 2–3 tavuisen etunimien, kuten Alexander Smith, kanssa. Pitkät 3+ tavuisen perheenimet kuten Deshmukh sopivat parhaiten iskeviin 1–2 tavuisen etunimen kanssa välttäen yhteneviä loppu- ja alkutavuja.</p>
 
         <h3>3. Turvallinen Teollinen Datastandardi (RFC 2606 &amp; Anti-Fraud)</h3>

@@ -197,7 +197,7 @@
             <button type="button" class="seg-btn active" data-gender="any">Mõni</button>
             <button type="button" class="seg-btn" data-gender="male">Mees</button>
             <button type="button" class="seg-btn" data-gender="female">Naine</button>
-            <button type="button" class="seg-btn" data-gender="unisex">Unisex</button>
+            <button type="button" class="seg-btn" data-gender="unisex">Vaba</button>
           </div>
         </div>
         <div class="control-group">
@@ -235,7 +235,7 @@
           </select>
         </div>
         <div id="unisexVibeWrap" class="control-group" hidden>
-          <label for="unisexVibeSelect">Unisex Vibe</label>
+          <label for="unisexVibeSelect">Vaba vibe</label>
           <select id="unisexVibeSelect">
             <option value="all">All Styles</option>
             <option value="Nature">Nature &amp; Earth</option>
@@ -265,9 +265,9 @@
       <!-- Mode 1: Persona -->
       <div id="personaPanel">
         <div class="action-bar">
-          <button id="generateBtn" type="button" class="btn btn-primary">Generate New Persona</button>
-          <button id="copyCardBtn" type="button" class="btn btn-secondary">Copy Full Card</button>
-          <button id="saveFavBtn" type="button" class="btn btn-outline">Save to Device</button>
+          <button id="generateBtn" type="button" class="btn btn-primary">Uus isiklikus ülesanne genereeri</button>
+          <button id="copyCardBtn" type="button" class="btn btn-secondary">Kopiraadi kopeerimine</button>
+          <button id="saveFavBtn" type="button" class="btn btn-outline">Salvesta seadmele</button>
           <span id="actionToast" class="toast-inline" hidden role="status"></span>
         </div>
         <p class="privacy-sla">100% client-side execution — synthetic names and RFC-2606 @example.com emaili ei koskesta mingit serverit.</p>
@@ -375,7 +375,7 @@
 
     <section class="panel-card" aria-label="Saved Personas on This Device">
       <div class="panel-header">
-        <h2>Saved Personas (On This Device)</h2>
+        <h2>Salvestatud isikud (selle seadme)</h2>
         <button id="clearFavBtn" type="button" class="btn-text" hidden>Clear All</button>
       </div>
       <div id="savedFavList" class="history-list"></div>

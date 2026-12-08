@@ -1,9 +1,9 @@
 {
   "title": "NameGen — مولد الأسماء العشوائية والاسمية حسب الجنس (مجاني)",
-  "description": "Generate random Male, Female & Gender-Neutral fake names across 18+ countries with RFC-2606 safe emails, first-last syllable matching & CSV/JSON/SQL export.",
+  "description": "قم بإنشاء أسماء وهمية عشوائية ذكرية وأنثوية وغير جنسية في 18+ دولة مع بريد إلكتروني آمن RFC-2606، مطابقة أحرفyllable الأولى والأخيرة، والتصدير بصيغة CSV/JSON/SQL.",
   "kicker": "100% Free • No Signup • Zero Server Tracking",
   "h1": "مولد أسماء عشوائية واسمية حسب الجنس مجاناً",
-  "subtitle": "Generate realistic Male, Female & Gender-Neutral personas across India, US, UK, Germany & 14+ regions—plus syllable name matching and 500-row CSV/JSON/SQL QA exports.",
+  "subtitle": "قم بإنشاء شخصيات واقعية ذكرية وأنثوية وغير جنسية في الهند والولايات المتحدة والمملكة المتحدة وألمانيا و14+ مناطق - بالإضافة إلى مطابقة أسماءyllables والتصدير CSV/JSON/SQL لصفوف 500.",
   "nav_home": "الرئيسية",
   "nav_tools": "أدوات أخرى",
   "nav_guides": "دليل",
@@ -60,9 +60,10 @@
   "lbl_seed": "قفل البذرة (اختياري)",
   "lbl_fixed_last": "تثبيت اسم العائلة (اختياري)",
   "lbl_email_fmt": "تنسيق البريد الإلكتروني الآمن للاختبار",
-  "btn_generate": "Generate New Persona",
-  "btn_copy_card": "Copy Full Card",
-  "btn_save_fav": "Save to Device",
+  "btn_generate": "شخصية جديدة",
+  "btn_copy_card": "نسخ البطاقة الكاملة",
+  "btn_save_fav": "حفظ على الجهاز",
   "privacy_sla": "تنفيذ 100% من جهة العميل — الأسماء الاصطناعية ورسائل البريد الإلكتروني RFC-2606 @example.com لا تلمس أي خادم أبداً.",
-  "batch_title": "دفعة سريعة (اضغط Copy لاستخراج أي اسم)"
+  "batch_title": "دفعة سريعة (اضغط Copy لاستخراج أي اسم)",
+  "saved_title": "الشخصيات المحفوظة (على هذا الجهاز)"
 }

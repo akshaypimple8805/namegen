@@ -185,19 +185,19 @@
     <section id="namegenStudio" class="studio-card" aria-label="Random and Fake Name Generator Tool">
       <div class="mode-tabs" role="tablist" aria-label="Generator modes">
         <button type="button" class="mode-tab active" data-mode="persona" role="tab">Персона &amp; Пол</button>
-        <button type="button" class="mode-tab" data-mode="matcher" role="tab">First ↔ Last Matcher</button>
-        <button type="button" class="mode-tab" data-mode="bulk" role="tab">Bulk CSV / JSON / SQL</button>
-        <button type="button" class="mode-tab" data-mode="username" role="tab">Username / Alias</button>
+        <button type="button" class="mode-tab" data-mode="matcher" role="tab">Первое ↔ Последнее совпадение</button>
+        <button type="button" class="mode-tab" data-mode="bulk" role="tab">Массовый CSV / JSON / SQL</button>
+        <button type="button" class="mode-tab" data-mode="username" role="tab">Имя пользователя / Алиас</button>
       </div>
 
       <div class="controls-grid">
         <div class="control-group">
           <label>Фильтр по полу</label>
           <div class="seg-group" role="group" aria-label="Gender selector">
-            <button type="button" class="seg-btn active" data-gender="any">Any</button>
-            <button type="button" class="seg-btn" data-gender="male">Male</button>
-            <button type="button" class="seg-btn" data-gender="female">Female</button>
-            <button type="button" class="seg-btn" data-gender="unisex">Unisex</button>
+            <button type="button" class="seg-btn active" data-gender="any">Любой</button>
+            <button type="button" class="seg-btn" data-gender="male">Мужской</button>
+            <button type="button" class="seg-btn" data-gender="female">Женский</button>
+            <button type="button" class="seg-btn" data-gender="unisex">Унисекс</button>
           </div>
         </div>
         <div class="control-group">
@@ -235,7 +235,7 @@
           </select>
         </div>
         <div id="unisexVibeWrap" class="control-group" hidden>
-          <label for="unisexVibeSelect">Unisex Vibe</label>
+          <label for="unisexVibeSelect">Унисекс вайб</label>
           <select id="unisexVibeSelect">
             <option value="all">All Styles</option>
             <option value="Nature">Nature &amp; Earth</option>
@@ -375,7 +375,7 @@
 
     <section class="panel-card" aria-label="Saved Personas on This Device">
       <div class="panel-header">
-        <h2>Saved Personas (On This Device)</h2>
+        <h2>Сохраненные персоны (На этом устройстве)</h2>
         <button id="clearFavBtn" type="button" class="btn-text" hidden>Clear All</button>
       </div>
       <div id="savedFavList" class="history-list"></div>

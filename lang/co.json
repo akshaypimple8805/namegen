@@ -45,11 +45,11 @@
   "a4": "No. Ogni email generata usa strettamente domini riservati IANA RFC-2606 (@example.com, @example.org, @example.net) e NameGen non crea mai carte di credito live, SSN reali o ID governativi attivi.",
   "q5": "Come aiuta Seed Lock gli ingegneri QA?",
   "a5": "Inserendo la stessa stringa seed come qa-run-42, il nostro generatore Mulberry32 forza l'output della stessa sequenza di nomi fittizi ed email a ogni run di test.",
-  "tab_persona": "Persona & Gender",
-  "tab_matcher": "First ↔ Last Matcher",
-  "tab_bulk": "Bulk CSV / JSON / SQL",
+  "tab_persona": "Persona e Genere",
+  "tab_matcher": "Primer ↔ Ultimu Matcher",
+  "tab_bulk": "CSV / JSON / SQL in Bulk",
   "tab_username": "Username / Alias",
-  "lbl_gender": "Gender Filter",
+  "lbl_gender": "Filtra per Genere",
   "g_any": "Cualchera",
   "g_male": "Maschiu",
   "g_female": "Femmina",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Copia Scheda Completa",
   "btn_save_fav": "Salva sul Dispositivo",
   "privacy_sla": "Esecuzione al 100% lato client — nomi sintetici ed email @example.com RFC-2606 non toccano mai alcun server.",
-  "batch_title": "Batch Veloce (Clicca Copia per Prendere Qualsiasi Nome)"
+  "batch_title": "Batch Veloce (Clicca Copia per Prendere Qualsiasi Nome)",
+  "saved_title": "Persona Salvate (Su Questo Dispositivo)"
 }

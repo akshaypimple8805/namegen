@@ -45,10 +45,10 @@
   "a4": "Jo. Çdo email gjetur është i sigurt me domeinët e rezervuar RFC-2606 nga IANA (@example.com, @example.org, @example.net) dhe NameGen asnjëherë nuk krijon karta kredit aktive, SSN reale ose ID-e government aktive.",
   "q5": "Çfarë ndihmon Seed Lock inženierët e QA?",
   "a5": "Nëse shkruani një string seed si qa-run-42, kthen generatori Mulberry32 një secilësi të njëjtë numër emra mock dhe email-on në çdo testim të ardhshëm.",
-  "tab_persona": "Persona & Gender",
-  "tab_matcher": "First ↔ Last Matcher",
-  "tab_bulk": "Bulk CSV / JSON / SQL",
-  "tab_username": "Username / Alias",
+  "tab_persona": "Persona dhe Gjinë",
+  "tab_matcher": "Përfillim ↔ Mbiemër",
+  "tab_bulk": "CSV / JSON / SQL në Bulk",
+  "tab_username": "Emri përdorues / Alias",
   "lbl_gender": "Filter Gender",
   "g_any": "Çdo",
   "g_male": "Mashkull",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Kopjë Card Completa",
   "btn_save_fav": "Ruaj në Shtyp",
   "privacy_sla": "Ekzekutim në klient 100% — emra sintetike dhe emajl RFC-2606 @example.com asnjëherë nuk shtohen në server.",
-  "batch_title": "Bashkëshort Shpejt (Kliko Kopjë për të Marrër Një Emër)"
+  "batch_title": "Bashkëshort Shpejt (Kliko Kopjë për të Marrër Një Emër)",
+  "saved_title": "Persona të Ruajtura (Në këtë Shtatzet)"
 }

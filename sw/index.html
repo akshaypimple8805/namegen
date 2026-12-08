@@ -185,19 +185,19 @@
     <section id="namegenStudio" class="studio-card" aria-label="Random and Fake Name Generator Tool">
       <div class="mode-tabs" role="tablist" aria-label="Generator modes">
         <button type="button" class="mode-tab active" data-mode="persona" role="tab">Persona &amp; Jinsia</button>
-        <button type="button" class="mode-tab" data-mode="matcher" role="tab">First ↔ Last Matcher</button>
-        <button type="button" class="mode-tab" data-mode="bulk" role="tab">Bulk CSV / JSON / SQL</button>
-        <button type="button" class="mode-tab" data-mode="username" role="tab">Username / Alias</button>
+        <button type="button" class="mode-tab" data-mode="matcher" role="tab">Mwanzo ↔ Mwisho</button>
+        <button type="button" class="mode-tab" data-mode="bulk" role="tab">CSV / JSON / SQL kwa kiasi</button>
+        <button type="button" class="mode-tab" data-mode="username" role="tab">Utengano / Alias</button>
       </div>
 
       <div class="controls-grid">
         <div class="control-group">
           <label>Umoja wa Jinsia</label>
           <div class="seg-group" role="group" aria-label="Gender selector">
-            <button type="button" class="seg-btn active" data-gender="any">Any</button>
-            <button type="button" class="seg-btn" data-gender="male">Male</button>
-            <button type="button" class="seg-btn" data-gender="female">Female</button>
-            <button type="button" class="seg-btn" data-gender="unisex">Unisex</button>
+            <button type="button" class="seg-btn active" data-gender="any">Nzima</button>
+            <button type="button" class="seg-btn" data-gender="male">Macho</button>
+            <button type="button" class="seg-btn" data-gender="female">Femela</button>
+            <button type="button" class="seg-btn" data-gender="unisex">Laini</button>
           </div>
         </div>
         <div class="control-group">
@@ -235,7 +235,7 @@
           </select>
         </div>
         <div id="unisexVibeWrap" class="control-group" hidden>
-          <label for="unisexVibeSelect">Unisex Vibe</label>
+          <label for="unisexVibeSelect">Ushirika wa Kipekee</label>
           <select id="unisexVibeSelect">
             <option value="all">All Styles</option>
             <option value="Nature">Nature &amp; Earth</option>
@@ -245,15 +245,15 @@
           </select>
         </div>
         <div class="control-group">
-          <label for="seedInput">Seed Lock (Optional)</label>
+          <label for="seedInput">Kichwa cha Kuchora (Optional)</label>
           <input id="seedInput" type="text" placeholder="e.g. qa-run-42">
         </div>
         <div class="control-group">
-          <label for="fixedLastInput">Lock Surname (Optional)</label>
+          <label for="fixedLastInput">Kichwa cha Surname (Optional)</label>
           <input id="fixedLastInput" type="text" placeholder="e.g. Deshmukh">
         </div>
         <div class="control-group">
-          <label for="emailStyleSelect">Safe Test Email Style</label>
+          <label for="emailStyleSelect">Mfumo wa Barua pepe wa Utafutaji</label>
           <select id="emailStyleSelect">
             <option value="dot">first.last@example.com</option>
             <option value="under">first_last@example.org</option>
@@ -265,12 +265,12 @@
       <!-- Mode 1: Persona -->
       <div id="personaPanel">
         <div class="action-bar">
-          <button id="generateBtn" type="button" class="btn btn-primary">Generate New Persona</button>
-          <button id="copyCardBtn" type="button" class="btn btn-secondary">Copy Full Card</button>
-          <button id="saveFavBtn" type="button" class="btn btn-outline">Save to Device</button>
+          <button id="generateBtn" type="button" class="btn btn-primary">Kichwa cha Kibinafsi Mpya</button>
+          <button id="copyCardBtn" type="button" class="btn btn-secondary">Kuchora Penu la Kila Kitu</button>
+          <button id="saveFavBtn" type="button" class="btn btn-outline">Kusimama kwa Jukwaa</button>
           <span id="actionToast" class="toast-inline" hidden role="status"></span>
         </div>
-        <p class="privacy-sla">100% client-side execution — synthetic names and RFC-2606 @example.com emails never touch any server.</p>
+        <p class="privacy-sla">Uhamisho mkali kwa mfumo wa sehemu nyingi — enzi za kina na barua pepe @example.com zilizo na RFC-2606 hazitengenezwa kwenye jukwaa la kimataifa.</p>
 
         <div class="persona-box">
           <div class="persona-head">
@@ -280,7 +280,7 @@
             </div>
           </div>
           <div id="personaFields" class="persona-fields"></div>
-          <h3 style="margin:18px 0 8px;font-size:0.95rem;">Quick Batch (Click Copy to Grab Any Name)</h3>
+          <h3 style="margin:18px 0 8px;font-size:0.95rem;">Kipindi cha Kiasi (Tumia Kuchora ili Kuambia Neno Mmoyoni)</h3>
           <div id="quickBatchList" class="name-chips-list"></div>
         </div>
       </div>
@@ -375,7 +375,7 @@
 
     <section class="panel-card" aria-label="Saved Personas on This Device">
       <div class="panel-header">
-        <h2>Saved Personas (On This Device)</h2>
+        <h2>Enzi za Kibinafsi (Kwenye Jukwaa Hili)</h2>
         <button id="clearFavBtn" type="button" class="btn-text" hidden>Clear All</button>
       </div>
       <div id="savedFavList" class="history-list"></div>

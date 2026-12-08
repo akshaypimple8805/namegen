@@ -50,13 +50,13 @@
   "tab_bulk": "バルクCSV / JSON / SQL",
   "tab_username": "ユーザー名 / エイリアス",
   "lbl_gender": "性別フィルタ",
-  "g_any": "Any",
-  "g_male": "Male",
-  "g_female": "Female",
-  "g_unisex": "Unisex",
+  "g_any": "どなたでも",
+  "g_male": "男性",
+  "g_female": "女性",
+  "g_unisex": "無性別",
   "lbl_region": "国 / 出身",
   "lbl_subregion": "Indiaリージョン",
-  "lbl_vibe": "Unisex Vibe",
+  "lbl_vibe": "無性別の雰囲気",
   "lbl_seed": "シードロック（オプション）",
   "lbl_fixed_last": "姓のロック（オプション）",
   "lbl_email_fmt": "安全なテストメール形式",
@@ -64,5 +64,6 @@
   "btn_copy_card": "フルカードをコピー",
   "btn_save_fav": "デバイスに保存",
   "privacy_sla": "100% クライアントサイド実行 — 合成名とRFC-2606 @example.comメールは決してサーバーに触れません。",
-  "batch_title": "クイックバッチ（任意の名前をゲットするにはCopyをクリック）"
+  "batch_title": "クイックバッチ（任意の名前をゲットするにはCopyをクリック）",
+  "saved_title": "このデバイスで保存されたペルソナ"
 }

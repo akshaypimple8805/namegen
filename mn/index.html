@@ -185,14 +185,14 @@
     <section id="namegenStudio" class="studio-card" aria-label="Random and Fake Name Generator Tool">
       <div class="mode-tabs" role="tablist" aria-label="Generator modes">
         <button type="button" class="mode-tab active" data-mode="persona" role="tab">Хүн төрөл ба Gender</button>
-        <button type="button" class="mode-tab" data-mode="matcher" role="tab">First ↔ Last Matcher</button>
-        <button type="button" class="mode-tab" data-mode="bulk" role="tab">Bulk CSV / JSON / SQL</button>
-        <button type="button" class="mode-tab" data-mode="username" role="tab">Username / Alias</button>
+        <button type="button" class="mode-tab" data-mode="matcher" role="tab">Эхний эсвэл сүүлийн нэрийг орчуулах</button>
+        <button type="button" class="mode-tab" data-mode="bulk" role="tab">Бүхний утга / JSON / SQL</button>
+        <button type="button" class="mode-tab" data-mode="username" role="tab">Хэрэглэгчийн нэр / Алиас</button>
       </div>
 
       <div class="controls-grid">
         <div class="control-group">
-          <label>Gender Filter</label>
+          <label>Эрэгтэйг сонгох</label>
           <div class="seg-group" role="group" aria-label="Gender selector">
             <button type="button" class="seg-btn active" data-gender="any">Эртний</button>
             <button type="button" class="seg-btn" data-gender="male">Эрэлж</button>
@@ -375,7 +375,7 @@
 
     <section class="panel-card" aria-label="Saved Personas on This Device">
       <div class="panel-header">
-        <h2>Saved Personas (On This Device)</h2>
+        <h2>Хадгалагдсан Нэр төрөл (Энэ Өөрчлөгч)</h2>
         <button id="clearFavBtn" type="button" class="btn-text" hidden>Clear All</button>
       </div>
       <div id="savedFavList" class="history-list"></div>
@@ -390,13 +390,13 @@
         <h2>Үнэмлэгийн Нэр Өнгөрсөн Formation, Gender Filtering &amp; Safe QA Testingiin Зууны Үндсэн Гайд</h2>
         <div class="aeo-capsule">Эрхийн Отговор: Male, Female эсрэг нэрийг сонгох, өдрийн туршлага орчин орон edoо Indian sub-region сонгох Generate товчийг дарж realistic test personas эсвэл 500-р CSV, JSON эсвэл SQL record-ийг offline-ор create хийж болох. Үйлдвэрлэлийн сервер хадгалынгүй ба RFC-2606 хамгийн сайн тест домейнууд.</div>
 
-        <h3>1. Gender-Balanced &amp; Non-Binary Naming Options</h3>
+        <h3>1. Эрэгтэй, бишлэггүй нэрийг сонгож авах</h3>
         <p>Үндсэн генераторын тулд бинарь assumptions эсвэл орчин үеийн буруу формы оролцохыг алдартай боловч NameGen verified regional arrays Male, Female эсрэг нэрийг сүүлийн хураандаа бөглөгчир нь сольж чадах боломжийг олгодог.</p>
 
-        <h3>2. First ↔ Last Name Syllable Balancing Formula</h3>
+        <h3>2. Эхний эсвэл сүүлийн нэрийн үг үсгийн үнэмэрт гаргах төлөвлөгөө</h3>
         <p>Smith эсвэл Sen гэсэн 1-syllable сөлийн нэрүүд Alexander Smith гэсэн 2–3 syllable first name-сөөд илүү саад хэв маягаар чухалдаг. Deshmukh гэсэн 3+ syllable family names нь crisp 1–2 syllable given names-сөөд илүү саад хэв маягаар чухалдаг ending эсвэл starting consonants ашиглагдахаас хамгийн саад.</p>
 
-        <h3>3. Safe Synthetic Data Standards (RFC 2606 &amp; Anti-Fraud)</h3>
+        <h3>3. Үйлдвэрлэлтээс хамгийн багадаа хамгийн сайн орчин үеийн өгүүлбэр</h3>
         <p>Эхлэл ашиглан хүнгийн хүний өгүүлбэрүүдийг орчин үеийн податбазыг ашиглах GDPR-ын хуулийн оролцохыг буулгаж, хүний мэдээллийг хамгийн сүүлийн хувилбарууд хянахгүй. NameGen нь @example.com, @example.org, ба 555 эсвэл 90000 шалтгаан үнэмлэх тоотой номын бүлгийг шийдвэрлэнэ, эсвэл автоматад ажилладаг QA email эсвэл SMS-ээр эх сурвалжтай хүмүүсийн мэдээллийг хамгийн сүүлийн хувилбарууд хянахгүй.</p>
 
         <div class="trust-bar">
@@ -417,8 +417,8 @@
         <div class="cards-grid-2">
           <div class="mini-card"><h3>4 Специалиугаач Tool иймд UI</h3><p>Эх сурвалж Persona Cards, First-Last Syllable Matcher, Bulk CSV/JSON/SQL Studio, ба Handle Forge-ын хооронд нэгтгэхэд илүү их.</p></div>
           <div class="mini-card"><h3>Mulberry32 Seed Reproducibility</h3><p>Эдгээр нь авсан текст эсвээр тоотой ном seed-ийг хадгалж, Selenium, Playwright, эсвэр Cypress тестүүд нь идэвхитэй мөгөлийн хүмүүсийг үүсгэнэ.</p></div>
-          <div class="mini-card"><h3>Indian &amp; Global Sub-Regions</h3><p>Индээс Север, Зааш, Өмнөс, Өмнөгийн Regions-ийг filter хийж, US, UK, Германи, Канада, Япони, Корея, Бразилд эсвэр Arabic pools-аас доорхойн.</p></div>
-          <div class="mini-card"><h3>100% Client-Side Speed</h3><p>2 секунд дотор Loads хийхэд zero backend latency-ийг ашиглаж Service Worker caching ашиглараа offline-аас илүү их ажилладаг.</p></div>
+          <div class="mini-card"><h3>Индий эсвэл глобаль хотын хэсэг</h3><p>Индээс Север, Зааш, Өмнөс, Өмнөгийн Regions-ийг filter хийж, US, UK, Германи, Канада, Япони, Корея, Бразилд эсвэр Arabic pools-аас доорхойн.</p></div>
+          <div class="mini-card"><h3>100% Клиент-side Speed</h3><p>2 секунд дотор Loads хийхэд zero backend latency-ийг ашиглаж Service Worker caching ашиглараа offline-аас илүү их ажилладаг.</p></div>
         </div>
       </section>
 

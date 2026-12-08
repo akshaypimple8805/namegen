@@ -64,5 +64,6 @@
   "btn_copy_card": "复制完整卡片",
   "btn_save_fav": "保存到设备",
   "privacy_sla": "100% 客户端执行——合成名字和 RFC-2606 @example.com 邮箱绝不触及任何服务器。",
-  "batch_title": "快速批量（点击复制获取任意名字）"
+  "batch_title": "快速批量（点击复制获取任意名字）",
+  "saved_title": "已保存的人物（本地设备）"
 }

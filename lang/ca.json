@@ -47,7 +47,7 @@
   "a5": "Introdueix la mateixa cadena de text com a seed, com ara qa-run-42, per a forçar al generador Mulberry32 a sortir la mateixa seqüència de noms i emails mock en cada esecució de prova.",
   "tab_persona": "Persona & Gènere",
   "tab_matcher": "Primer-Últim Matcher",
-  "tab_bulk": "Bulk CSV / JSON / SQL",
+  "tab_bulk": "CSV / JSON / SQL en massa",
   "tab_username": "Alias / Maneig",
   "lbl_gender": "Filtre per Gènere",
   "g_any": "Any",
@@ -57,12 +57,13 @@
   "lbl_region": "País / Origen",
   "lbl_subregion": "Subregion Indiana",
   "lbl_vibe": "Vibe Unisex",
-  "lbl_seed": "Seed Lock (Optional)",
+  "lbl_seed": "Bloc de l'ull (Opcional)",
   "lbl_fixed_last": "Bloqueu Cognom (Optional)",
   "lbl_email_fmt": "Estil Email de Prova Segur",
   "btn_generate": "Genera Nova Persona",
   "btn_copy_card": "Copiar Targeta Completa",
   "btn_save_fav": "Guardar en Dispositiu",
   "privacy_sla": "Execució 100% del costat del client -- noms sintètics i emails RFC-2606 @example.com mai tocan cap servidor.",
-  "batch_title": "Lotes Ràpids (Prem Copiar per Obtenir qualsevol Nom)"
+  "batch_title": "Lotes Ràpids (Prem Copiar per Obtenir qualsevol Nom)",
+  "saved_title": "Persones guardades (En aquest dispositiu)"
 }

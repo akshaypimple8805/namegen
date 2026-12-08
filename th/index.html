@@ -186,18 +186,18 @@
       <div class="mode-tabs" role="tablist" aria-label="Generator modes">
         <button type="button" class="mode-tab active" data-mode="persona" role="tab">ตัวตนและเพศ</button>
         <button type="button" class="mode-tab" data-mode="matcher" role="tab">ต้น-ปลาย Matcher</button>
-        <button type="button" class="mode-tab" data-mode="bulk" role="tab">Bulk CSV / JSON / SQL</button>
-        <button type="button" class="mode-tab" data-mode="username" role="tab">Username / Alias</button>
+        <button type="button" class="mode-tab" data-mode="bulk" role="tab">บูลก CSV / JSON / SQL</button>
+        <button type="button" class="mode-tab" data-mode="username" role="tab">ชื่อผู้ใช้ / อัลิอาส</button>
       </div>
 
       <div class="controls-grid">
         <div class="control-group">
           <label>กรองเพศ</label>
           <div class="seg-group" role="group" aria-label="Gender selector">
-            <button type="button" class="seg-btn active" data-gender="any">Any</button>
-            <button type="button" class="seg-btn" data-gender="male">Male</button>
-            <button type="button" class="seg-btn" data-gender="female">Female</button>
-            <button type="button" class="seg-btn" data-gender="unisex">Unisex</button>
+            <button type="button" class="seg-btn active" data-gender="any">ทุกเพศ</button>
+            <button type="button" class="seg-btn" data-gender="male">ชาย</button>
+            <button type="button" class="seg-btn" data-gender="female">หญิง</button>
+            <button type="button" class="seg-btn" data-gender="unisex">ไม่แบ่งเพศ</button>
           </div>
         </div>
         <div class="control-group">
@@ -235,7 +235,7 @@
           </select>
         </div>
         <div id="unisexVibeWrap" class="control-group" hidden>
-          <label for="unisexVibeSelect">Unisex Vibe</label>
+          <label for="unisexVibeSelect">บรรยากาศไม่แบ่งเพศ</label>
           <select id="unisexVibeSelect">
             <option value="all">All Styles</option>
             <option value="Nature">Nature &amp; Earth</option>
@@ -265,9 +265,9 @@
       <!-- Mode 1: Persona -->
       <div id="personaPanel">
         <div class="action-bar">
-          <button id="generateBtn" type="button" class="btn btn-primary">Generate New Persona</button>
-          <button id="copyCardBtn" type="button" class="btn btn-secondary">Copy Full Card</button>
-          <button id="saveFavBtn" type="button" class="btn btn-outline">Save to Device</button>
+          <button id="generateBtn" type="button" class="btn btn-primary">สร้างตัวละครใหม่</button>
+          <button id="copyCardBtn" type="button" class="btn btn-secondary">คัดลอกการ์ดทั้งใบ</button>
+          <button id="saveFavBtn" type="button" class="btn btn-outline">บันทึกเป็นไฟล์ลงเครื่อง</button>
           <span id="actionToast" class="toast-inline" hidden role="status"></span>
         </div>
         <p class="privacy-sla">การดำเนินการ 100% แบบฝั่งไคลเอ็นต์ — ชื่อสมมติและอีเมล @example.com ที่ปลอดภัยไม่เคยสัมผัสเซิร์ฟเวอร์ใดๆ</p>
@@ -375,7 +375,7 @@
 
     <section class="panel-card" aria-label="Saved Personas on This Device">
       <div class="panel-header">
-        <h2>Saved Personas (On This Device)</h2>
+        <h2>ตัวละครที่บันทึกไว้ (บนอุปกรณ์นี้)</h2>
         <button id="clearFavBtn" type="button" class="btn-text" hidden>Clear All</button>
       </div>
       <div id="savedFavList" class="history-list"></div>

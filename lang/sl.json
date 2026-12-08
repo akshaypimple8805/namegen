@@ -1,5 +1,5 @@
 {
-  "title": "NameGen — Random & Fake Name Generator by Gender (Free)",
+  "title": "NameGen — Generator Imen po Spolu (Brezen)",
   "description": "Generiraj naključna imena za moškega, ženske in brez spolnega identiteta preko 18+ držav z varnimi RFC-2606 email-om, utežo prvih in zadnjih slab in izvoz CSV/JSON/SQL.",
   "kicker": "100% Brezplačno • Ni prijave • Ni kakšnega pratilnika na serverskih podatkih",
   "h1": "Besplaten generator naključnih in lažnih imen po spolu",
@@ -53,10 +53,10 @@
   "g_any": "Smej",
   "g_male": "Moški",
   "g_female": "Ženske",
-  "g_unisex": "Unisex",
+  "g_unisex": "Neodrečen",
   "lbl_region": "Država / Izvor",
   "lbl_subregion": "India Regija",
-  "lbl_vibe": "Unisex Vibe",
+  "lbl_vibe": "Neodrečen Vibe",
   "lbl_seed": "Seed Lock (Opicionalno)",
   "lbl_fixed_last": "Zakleni Priimek (Opicionalno)",
   "lbl_email_fmt": "Varni Testni Email Stil",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Kopiraj Celotno Kartico",
   "btn_save_fav": "Shrani na Orodje",
   "privacy_sla": "100% izvajanje na klientskem bralcu — sintetična imena in RFC-2606 @example.com emaili nikoli ne dotikne nobenega serverja.",
-  "batch_title": "Hitro Poravnanje (Kliknite Copy, da pridobite katerikoli Ime)"
+  "batch_title": "Hitro Poravnanje (Kliknite Copy, da pridobite katerikoli Ime)",
+  "saved_title": "Shranjeni Osobniki (Na Temu Napravi)"
 }

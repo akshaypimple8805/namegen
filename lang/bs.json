@@ -55,7 +55,7 @@
   "g_female": "Ženski",
   "g_unisex": "Nepoloženi",
   "lbl_region": "Zemlja / Početak",
-  "lbl_subregion": "India Region",
+  "lbl_subregion": "Regija Indije",
   "lbl_vibe": "Nepoloženi vibe",
   "lbl_seed": "Seed Lock (Opsional)",
   "lbl_fixed_last": "Zaključaj Prezime (Opsional)",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Kopiraj Pun Karton",
   "btn_save_fav": "Spremi na Uređaj",
   "privacy_sla": "100% izvršavanje na klijentu — sintetična imena i RFC-2606 @example.com emailovi nikada ne dodiru server.",
-  "batch_title": "Brza Skupina (Kliknite Kopiraj da Preuzmete Ime)"
+  "batch_title": "Brza Skupina (Kliknite Kopiraj da Preuzmete Ime)",
+  "saved_title": "Spremljene Osobe (Na Ovoj Uređaj)"
 }

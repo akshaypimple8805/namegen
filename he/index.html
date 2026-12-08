@@ -184,20 +184,20 @@
 
     <section id="namegenStudio" class="studio-card" aria-label="Random and Fake Name Generator Tool">
       <div class="mode-tabs" role="tablist" aria-label="Generator modes">
-        <button type="button" class="mode-tab active" data-mode="persona" role="tab">Persona &amp; Gender</button>
-        <button type="button" class="mode-tab" data-mode="matcher" role="tab">First ↔ Last Matcher</button>
-        <button type="button" class="mode-tab" data-mode="bulk" role="tab">Bulk CSV / JSON / SQL</button>
-        <button type="button" class="mode-tab" data-mode="username" role="tab">Username / Alias</button>
+        <button type="button" class="mode-tab active" data-mode="persona" role="tab">אישיות ומגדר</button>
+        <button type="button" class="mode-tab" data-mode="matcher" role="tab">מאתר התאמה ראשון-לאחרון</button>
+        <button type="button" class="mode-tab" data-mode="bulk" role="tab">CSV / JSON / SQL במסלול</button>
+        <button type="button" class="mode-tab" data-mode="username" role="tab">שם משתמש / נמוטרון</button>
       </div>
 
       <div class="controls-grid">
         <div class="control-group">
           <label>סנן מין</label>
           <div class="seg-group" role="group" aria-label="Gender selector">
-            <button type="button" class="seg-btn active" data-gender="any">Any</button>
-            <button type="button" class="seg-btn" data-gender="male">Male</button>
-            <button type="button" class="seg-btn" data-gender="female">Female</button>
-            <button type="button" class="seg-btn" data-gender="unisex">Unisex</button>
+            <button type="button" class="seg-btn active" data-gender="any">כל</button>
+            <button type="button" class="seg-btn" data-gender="male">זכר</button>
+            <button type="button" class="seg-btn" data-gender="female">נקבה</button>
+            <button type="button" class="seg-btn" data-gender="unisex">לא מוגדר מינית</button>
           </div>
         </div>
         <div class="control-group">
@@ -235,7 +235,7 @@
           </select>
         </div>
         <div id="unisexVibeWrap" class="control-group" hidden>
-          <label for="unisexVibeSelect">Unisex Vibe</label>
+          <label for="unisexVibeSelect">אווירה נייטרלית</label>
           <select id="unisexVibeSelect">
             <option value="all">All Styles</option>
             <option value="Nature">Nature &amp; Earth</option>
@@ -265,9 +265,9 @@
       <!-- Mode 1: Persona -->
       <div id="personaPanel">
         <div class="action-bar">
-          <button id="generateBtn" type="button" class="btn btn-primary">Generate New Persona</button>
-          <button id="copyCardBtn" type="button" class="btn btn-secondary">Copy Full Card</button>
-          <button id="saveFavBtn" type="button" class="btn btn-outline">Save to Device</button>
+          <button id="generateBtn" type="button" class="btn btn-primary">צור נמוטרון חדש</button>
+          <button id="copyCardBtn" type="button" class="btn btn-secondary">העתק כרטיס מלא</button>
+          <button id="saveFavBtn" type="button" class="btn btn-outline">שמור למכשיר</button>
           <span id="actionToast" class="toast-inline" hidden role="status"></span>
         </div>
         <p class="privacy-sla">ביצוע 100% בצד לקוח — שמות סינתטיים ואימיילים של RFC-2606 אף פעם לא נוגעים בשום שרת.</p>
@@ -375,7 +375,7 @@
 
     <section class="panel-card" aria-label="Saved Personas on This Device">
       <div class="panel-header">
-        <h2>Saved Personas (On This Device)</h2>
+        <h2>נמוטרונים שנשמרו (במכשיר זה)</h2>
         <button id="clearFavBtn" type="button" class="btn-text" hidden>Clear All</button>
       </div>
       <div id="savedFavList" class="history-list"></div>
@@ -417,7 +417,7 @@
         <div class="cards-grid-2">
           <div class="mini-card"><h3>4 כלים ייעודיים ב-UI אחד</h3><p>עברו באופן מיידי בין Persona Cards, First-Last Syllable Matcher, Bulk CSV/JSON/SQL Studio, ו-Handle Forge.</p></div>
           <div class="mini-card"><h3>Mulberry32 Seed Reproducibility</h3><p>נעלו כל טקסט או מספר Seed כך שמבחני Selenium, Playwright, או Cypress שלכם ייצרו משתמשי Mock זהים.</p></div>
-          <div class="mini-card"><h3>Indian &amp; Global Sub-Regions</h3><p>סננו India לפי North, West, South, ו-East לצד US, UK, Germany, Canada, Japan, Korea, Brazil, ומאגרים ערביים.</p></div>
+          <div class="mini-card"><h3>אזורים תת-גלובליים הודיים וגלובליים</h3><p>סננו India לפי North, West, South, ו-East לצד US, UK, Germany, Canada, Japan, Korea, Brazil, ומאגרים ערביים.</p></div>
           <div class="mini-card"><h3>מהירות 100% בצד לקוח</h3><p>טוען פחות משתי שניות עם איחור backend אפס ועובד offline via Service Worker caching.</p></div>
         </div>
       </section>

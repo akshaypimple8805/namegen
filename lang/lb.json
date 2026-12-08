@@ -11,11 +11,11 @@
   "intro": "NameGen ass e frije, browser-basierte random Name an Fake-Identität Persona Generator fir QA Software Engineer, UX Designer, Writer an privacy-besinnte Besoucher. Jeder Name, RFC-2606 @example.com E-Mail, Test Telefon Muster an bulk Export lafft 100% lokal in eurem Browser wäider Daten op keener Server gespeichert.",
   "guide_h2": "Vollständiger Guide zu Random Name Generation, Gender Filtering & Safe QA Testing",
   "guide_capsule": "Direkte Antwort: Wähl Männlech, Weiblech oder Gender-Neutral, selektier euer Land oder Indian Sub-Region an tippe Generate um realistische Test-Persona oder bis 500 CSV, JSON un SQL Datensätze offline—wäider Zero Server Storage an strikter RFC-2606 sicher Test Domains.",
-  "sec1_h3": "1. Gender-Balanced & Non-Binary Naming Options",
+  "sec1_h3": "1. Geschiedsgleicht & Non-Binary Nammöglichkeite",
   "sec1_p": "Alte Generatoren sperren euch binary Annahmen an oder gebrochene Formulare. NameGen splittert verifie regional Arrays in Mann, Weib un Gender-Neutral Pools, letz euch mühelos zwischeschitt traditionelle Namen, modere Nachnamen an kuratiert unisex Aliase.",
-  "sec2_h3": "2. First ↔ Last Name Syllable Balancing Formula",
+  "sec2_h3": "2. First ↔ Last Name Silben-Balancing-Formel",
   "sec2_p": "Kuerze 1-Silben Nachnamen wie Smith oder Sen klinken smooter mit länge 2–3 Silben Vornamen wie Alexander Smith. Longe 3+ Silben Familiennamen wie Deshmukh paaren best mit krisper 1–2 Silben Given Names wäider vermeidend matchen ending an starting Konsonanten.",
-  "sec3_h3": "3. Safe Synthetic Data Standards (RFC 2606 & Anti-Fraud)",
+  "sec3_h3": "3. Siicher Synthetisch-Daten-Standard (RFC 2606 & Anti-Fraud)",
   "sec3_p": "Déi Benotzungpersonnendaten direkt an Staging-Datenbasen verletzen GDPR a Datenschutzregeln. NameGen emittiert strikter @example.com, @example.org a reservé 555 oder 90000 Blöcke fir Testnummern, soweit kei automatiserter QA-E-Mail oder SMS echte Person kontaktiert.",
   "feat_h2": "Wesentliche Merkmale fir Tester, Schreiber a Datenschutz",
   "f1_t": "4 Spezialisée Toos i einer UI",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Vollständige Karte Kopieren",
   "btn_save_fav": "Auf Gerät Speichern",
   "privacy_sla": "100% clientseitige Ausführung — synthetische Namen und RFC-2606 @example.com E-Mails berühren niemals einen Server.",
-  "batch_title": "Schnelles Batch (Auf Kopieren Klicken, Um Jeden Namen Zu Erhalten)"
+  "batch_title": "Schnelles Batch (Auf Kopieren Klicken, Um Jeden Namen Zu Erhalten)",
+  "saved_title": "Saved Personas (On This Device)"
 }

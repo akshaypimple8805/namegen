@@ -64,5 +64,6 @@
   "btn_copy_card": "Teljes Lap Másolása",
   "btn_save_fav": "Mentés Eszközre",
   "privacy_sla": "100% Böngészőfutás — Szintetikus nevek és RFC-2606 @example.com e-mailek sosem érintik bármilyen szervert.",
-  "batch_title": "Gyors Tömege (Kattintson a Másolás gombra Bármilyen Névért)"
+  "batch_title": "Gyors Tömege (Kattintson a Másolás gombra Bármilyen Névért)",
+  "saved_title": "Mentett személyiségek (Ezen a gép)"
 }

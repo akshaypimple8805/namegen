@@ -22,7 +22,7 @@
   "f1_p": "به سرعت بین Persona Cards، First-Last Syllable Matcher، Bulk CSV/JSON/SQL Studio، و Handle Forge جابجا شوید.",
   "f2_t": "Seed Reproducibility Mulberry32",
   "f2_p": "هرچند متنی یا عددی Seed قفل کنید تا آزمون‌های خودکار Selenium، Playwright، یا Cypress کاربرانmock identical تولید کنند.",
-  "f3_t": "Indian & Global Sub-Regions",
+  "f3_t": "هنډ او ګلېرې شيځې",
   "f3_p": "هند را شمال، غرب، جنوب و شرق به alongside US، UK، Germany، Canada، Japan، Korea، Brazil، و Arabic pools فیلتر کنید.",
   "f4_t": "سرعت 100% سمت کلاینت",
   "f4_p": "تحت دو ثانیه بارگذاری می‌شود با صفر latenyBackend و از طریق Service Worker caching آفلاین کار می‌کند.",
@@ -48,7 +48,7 @@
   "tab_persona": "شخصیت و جنسیت",
   "tab_matcher": "Matcher اول ↔ آخر",
   "tab_bulk": "CSV / JSON / SQL دسته‌ای",
-  "tab_username": "Username / Alias",
+  "tab_username": "اسم کاربری / پښپښ",
   "lbl_gender": "فیلتر جنسیت",
   "g_any": "هر",
   "g_male": "مرد",
@@ -64,5 +64,6 @@
   "btn_copy_card": "کپی کامل کارت",
   "btn_save_fav": "ذخیره در دستگاه",
   "privacy_sla": "اجرای 100% سمت کلient — نام‌های синтеتی و ایمیل‌های @example.com RFC-2606 هرگز به هیچ سرور دسترسی پیدا نمی‌کنند.",
-  "batch_title": "بatches سریع (کلیک Copy برای دریافت هر نام)"
+  "batch_title": "بatches سریع (کلیک Copy برای دریافت هر نام)",
+  "saved_title": "پېژندک ټاکلونه (در یې دستگاه)"
 }

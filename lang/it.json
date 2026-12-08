@@ -46,8 +46,8 @@
   "q5": "In che modo Seed Lock aiuta gli ingegneri QA?",
   "a5": "Inserendo la stessa stringa seed come qa-run-42, il nostro generatore Mulberry32 forza l'output della stessa sequenza di nomi mock ed email identica ad ogni run di test.",
   "tab_persona": "Persona & Genere",
-  "tab_matcher": "First ↔ Last Matcher",
-  "tab_bulk": "Bulk CSV / JSON / SQL",
+  "tab_matcher": "Primo ↔ Ultimo Matcher",
+  "tab_bulk": "CSV / JSON / SQL in blocco",
   "tab_username": "Username / Alias",
   "lbl_gender": "Filtro per genere",
   "g_any": "Qualsiasi",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Copia card completa",
   "btn_save_fav": "Salva su dispositivo",
   "privacy_sla": "Esecuzione al 100% lato client — nomi sintetici e email RFC-2606 @example.com non toccano alcun server.",
-  "batch_title": "Batch Veloce (Clicca Copia per Prendere qualsiasi nome)"
+  "batch_title": "Batch Veloce (Clicca Copia per Prendere qualsiasi nome)",
+  "saved_title": "Persona Salvate (Su Questo Dispositivo)"
 }

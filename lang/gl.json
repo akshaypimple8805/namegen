@@ -64,5 +64,6 @@
   "btn_copy_card": "Copiar Cartela Completa",
   "btn_save_fav": "Gardar no Dispositivo",
   "privacy_sla": "Execución 100% do lado do cliente — nomes sintéticos e emails RFC-2606 @example.com nun tocan ningún servidor.",
-  "batch_title": "Lote Rápido (Click Copiar para Recoller Algun Nome)"
+  "batch_title": "Lote Rápido (Click Copiar para Recoller Algun Nome)",
+  "saved_title": "Personas Guardadas (Neste Dispositivo)"
 }

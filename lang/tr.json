@@ -1,5 +1,5 @@
 {
-  "title": "NameGen — Random & Fake Name Generator by Gender (Free)",
+  "title": "NameGen — Rastgele ve Cinsiyet Bazlı Sahte İsim Oluşturucu (Ücretsiz)",
   "description": "Rastgele ve sahte isim ücretsiz cinsiyet bazlı isim üreteci. 18+ ülke ile RFC-2606 güvenli e-posteler, first-last sylle matching ve CSV/JSON/SQL dışa aktarımı.",
   "kicker": "100% Ücretsiz • Kayıt Olmayan • Sunucu İzlemesi Yok",
   "h1": "Cinsiyet Bazlı Ücretsiz Random & Fake Name Generator",
@@ -22,7 +22,7 @@
   "f1_p": "Persona Kartları arasında anlık olarak geçiş yapın, First-Last Sylle Eşleştirici, Bulk CSV/JSON/SQL Studio ve Handle Forge.",
   "f2_t": "Mulberry32 Seed Reproducibility",
   "f2_p": "Herhangi bir metin veya sayı seed'ini kilitleyin, böylece Selenium, Playwright veya Cypress otomasyon testleriniz aynı mock kullanıcılarla aynı diziyi üretsin.",
-  "f3_t": "Indian & Global Sub-Regions",
+  "f3_t": "İndian & Global Alt Bölgeler",
   "f3_p": "India'yı North, West, South ve East ile US, UK, Germany, Canada, Japan, Korea, Brazil ve Arabic havuzları yanında filtreleyin.",
   "f4_t": "100% Client-Side Hız",
   "f4_p": "İki saniyadan altında yükler, backend gecikmesiz ve Service Worker önbelleği sayesinde offline'de çalışmaya devam eder.",
@@ -53,10 +53,10 @@
   "g_any": "Herhangi",
   "g_male": "Erkek",
   "g_female": "Kadın",
-  "g_unisex": "Unisex",
+  "g_unisex": "Karışık",
   "lbl_region": "Ülke / Kaynak",
   "lbl_subregion": "India Bölgesi",
-  "lbl_vibe": "Unisex Vibe",
+  "lbl_vibe": "Karışık Vibe",
   "lbl_seed": "Seed Kilitleme (İsteğe Bağlı)",
   "lbl_fixed_last": "Soyadı Kilitle (İsteğe Bağlı)",
   "lbl_email_fmt": "Güvenli Test E-postası Stili",
@@ -64,5 +64,6 @@
   "btn_copy_card": "Tam Kartı Kopyala",
   "btn_save_fav": "Cihaza Kaydet",
   "privacy_sla": "100% client-side çalıştırma — sahte isimler ve RFC-2606 @example.com e-postaları hiçbir sunucuya ulaşmaz.",
-  "batch_title": "Hızlı Toplu (Her İsim İçin Copy'ya Tıklayın)"
+  "batch_title": "Hızlı Toplu (Her İsim İçin Copy'ya Tıklayın)",
+  "saved_title": "Kaydedilmiş Kişiler (Bu Cihazda)"
 }
