@@ -13,8 +13,8 @@
   "guide_capsule": "ئەڭ يېقىن ئېگىر: ئېچىك، ئېچىك ئېچىك، ئەڭ يېقىن ەرگەن ەرگەن، ئۇلارنى چۈشتىرەپ Generate بېرىپ ۋاقتىك ەرگەن ۋاقتىك ەرگەننى يازىپ قويا، ئارىلاپ 500 CSV, JSON, SQL كىچىك رېكوردنى ئارىلىق توپلا، ئارقىلىق خادمنىڭ ئارقىلىق چوڭلاشتۇرغىسى يوق، RFC-2606 ئارقىلىق ئامالىي بولغان دامان نېمەتلىك.",
   "sec1_h3": "1. ئايباشقا بېرىمىشقا ناملانغان نېمەت",
   "sec1_p": "ئالدىنىڭ ناملانغاندا بېرىمىشقا نېمەتنى ياكى يېقىن نېمەتتە كېتىپ كېلىپ كېلىپ كېلىپ كېلىپ كېلىپ كېلىپ كېلىپ...",
-  "sec2_h3": "2. First ↔ Last Name Syllable Balancing Formula",
-  "sec2_p": "Short 1-syllable surnames like Smith or Sen sound smoother with longer 2–3 syllable first names such as Alexander Smith. Long 3+ syllable family names like Deshmukh pair best with crisp 1–2 syllable given names while avoiding matching ending and starting consonants.",
+  "sec2_h3": "2. ئەڭ يېقىن ەر ەر كېچىك ئېگىلىك ئېلىپ كۈچىيەتتىكى ئېگىلىك",
+  "sec2_p": "Smith yoki Sen kabi 1 ئېگىلىك ئېگىلىكfamilya ismi ۋە 2-3 ئېگىلىك given name (given name) ۋە ئۇيغۇرچە: Alexander Smith) ۋە 3+ ئېگىلىك family name (family name) ۋە: Deshmukh ۋە 1-2 syllable given names (given name) ۋە: crisp syllable first names (crisp syllable first names) ۋە starting and ending consonants (starting and ending consonants) ۋە matching (matching) to avoid.",
   "sec3_h3": "3. Safe Synthetic Data Standards (RFC 2606 & Anti-Fraud)",
   "sec3_p": "Staging bazalardagahger personal ma'lumotlar ishlatish GDPR va maxfiylik qoidalari bilan soliq bo'ladi. NameGen @example.com, @example.org, va sinov raqamlari bloklari (555 yoki 90000) faqat test uchun chiroyli bo'ladi, shuning uchun avtomatlashtirilgan QA emaili yoki SMS orqali asl odam bilan bog'liq bo'lmaydi.",
   "feat_h2": "Testerlar, Yazarlar va Maxfiylik uchun Asosiy Xususiyatlar",
@@ -45,7 +45,7 @@
   "a4": "لا. يوللانغان email IANA RFC-2606 reserved domains (@example.com, @example.org, @example.net) ۋاشقان strictly uses. NameGen never creates live credit cards, real SSNs, یا active government IDs.",
   "q5": "Seed Lock QA engineersدىكىدىكا چاشتايسىز؟",
   "a5": "Same seed string such as qa-run-42 entering forces our Mulberry32 generator to output the exact same sequence of mock names and emails on every test run.",
-  "tab_persona": "Persona & Gender",
+  "tab_persona": "Personanıң Genderi",
   "tab_matcher": "First ↔ Last Matcher",
   "tab_bulk": "Bulk CSV / JSON / SQL",
   "tab_username": "Username / Alias",
@@ -65,5 +65,5 @@
   "btn_save_fav": "تىپىكتىرغا ساڭا",
   "privacy_sla": "100% ئارقىلىق ئېغىز ئېچىرىش — ۋاقتىييچە ئېچكەن نېمە ۋاقتىغا چوڭ، @example.com ایمیلر سېرىكلەر.",
   "batch_title": "(Copy كۆرگۈنىدىكى) يېڭى نېم۟ ئالىپ كېلىش",
-  "saved_title": "Saved Personas (On This Device)"
+  "saved_title": "Bu qurallaqta saqlanayotgan Persona"
 }

@@ -22,7 +22,7 @@
   "f1_p": "Sai ko wanda ya taimaka cikin Persona Cards, First-Last Syllable Matcher, Bulk CSV/JSON/SQL Studio, kuma Handle Forge.",
   "f2_t": "Mulberry32 Seed Reproducibility",
   "f2_p": "Fita karuwa da karuwa da karuwa a cikin text kuma number ba za mu samu user da aka iya samu da identical ba ta automated Selenium, Playwright, kuma Cypress tests.",
-  "f3_t": "Indian & Global Sub-Regions",
+  "f3_t": "Indi da Global Sub-Regions",
   "f3_p": "Filter India ba za mu samu North, West, South, and East sauran US, UK, Germany, Canada, Japan, Korea, Brazil, kuma Arabic pools.",
   "f4_t": "100% Client-Side Speed",
   "f4_p": "Loads under two seconds with zero backend latency kuma keeps working offline via Service Worker caching.",
@@ -61,9 +61,9 @@
   "lbl_fixed_last": "Lock Surname (Optional)",
   "lbl_email_fmt": "Safin Test Email Style",
   "btn_generate": "Generate New Persona",
-  "btn_copy_card": "Copy Full Card",
-  "btn_save_fav": "Save to Device",
-  "privacy_sla": "100% client-side execution — synthetic names and RFC-2606 @example.com emails never touch any server.",
+  "btn_copy_card": "Karfafa kafa",
+  "btn_save_fav": "Matsalar dafa",
+  "privacy_sla": "100% execution da kasa — asarar nama shirye da @example.com RFC-2606 ko ga samu server.",
   "batch_title": "Kowane dawo (Kafa da kuma kofar Copy dawo)",
   "saved_title": "Inawo dawo (Baki da kowa gaba)"
 }

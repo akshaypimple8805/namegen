@@ -46,7 +46,7 @@
   "q5": "Seed Lock giúp kỹ sư QL như thế nào?",
   "a5": "Nhập chuỗi seed giống như qa-run-42 buộc generator Mulberry32 của chúng tôi ra sequence tên và email giả định giống hệt ở mọi lần chạy test.",
   "tab_persona": "Nhân vật & Giới tính",
-  "tab_matcher": "First ↔ Last Matcher",
+  "tab_matcher": "Matcher Đầu ↔ Cuối",
   "tab_bulk": "CSV / JSON / SQL hàng loạt",
   "tab_username": "Tên đăng nhập / Alias",
   "lbl_gender": "Lọc giới tính",

@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="cy" dir="ltr" data-theme="night">
+<html lang="cy" dir="ltr" data-theme="day">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>NameGen — Rhannol &amp; Nofn Nain o Gymen (Gwir)</title>
   <meta name="description" content="Rhannu enwion rhannol, Male, Female &amp; Gender-Neutral o 18+ gwlad gyda emails RFC-2606 yn ddiogel, cysylltiad sylfaen a CSV/JSON/SQL export.">
-  <meta name="theme-color" content="#070b14">
+  <meta name="theme-color" content="#f8fafc">
   <link rel="canonical" href="https://namegen.maharashtraboardsolutions.net/cy/">
   <link rel="alternate" hreflang="en" href="https://namegen.maharashtraboardsolutions.net/">
   <link rel="alternate" hreflang="es" href="https://namegen.maharashtraboardsolutions.net/es/">
@@ -186,8 +186,8 @@
       <div class="mode-tabs" role="tablist" aria-label="Generator modes">
         <button type="button" class="mode-tab active" data-mode="persona" role="tab">Person &amp; Gender</button>
         <button type="button" class="mode-tab" data-mode="matcher" role="tab">Cyntaf ↔ Diwedd Matcher</button>
-        <button type="button" class="mode-tab" data-mode="bulk" role="tab">Bulk CSV / JSON / SQL</button>
-        <button type="button" class="mode-tab" data-mode="username" role="tab">Username / Alias</button>
+        <button type="button" class="mode-tab" data-mode="bulk" role="tab">CSV / JSON / SQL yn Bylhau</button>
+        <button type="button" class="mode-tab" data-mode="username" role="tab">Nesaf / Alias</button>
       </div>
 
       <div class="controls-grid">
@@ -235,7 +235,7 @@
           </select>
         </div>
         <div id="unisexVibeWrap" class="control-group" hidden>
-          <label for="unisexVibeSelect">Unisex Vibe</label>
+          <label for="unisexVibeSelect">Tystiolaeth Unisex</label>
           <select id="unisexVibeSelect">
             <option value="all">All Styles</option>
             <option value="Nature">Nature &amp; Earth</option>
@@ -245,15 +245,15 @@
           </select>
         </div>
         <div class="control-group">
-          <label for="seedInput">Seed Lock (Optional)</label>
+          <label for="seedInput">Cofrestru Seed (Nesaf)</label>
           <input id="seedInput" type="text" placeholder="e.g. qa-run-42">
         </div>
         <div class="control-group">
-          <label for="fixedLastInput">Lock Surname (Optional)</label>
+          <label for="fixedLastInput">Cofrestru Enw Goch (Nesaf)</label>
           <input id="fixedLastInput" type="text" placeholder="e.g. Deshmukh">
         </div>
         <div class="control-group">
-          <label for="emailStyleSelect">Safe Test Email Style</label>
+          <label for="emailStyleSelect">Stori Eiliad Test Ddiogel</label>
           <select id="emailStyleSelect">
             <option value="dot">first.last@example.com</option>
             <option value="under">first_last@example.org</option>
@@ -266,11 +266,11 @@
       <div id="personaPanel">
         <div class="action-bar">
           <button id="generateBtn" type="button" class="btn btn-primary">New Persona Generate</button>
-          <button id="copyCardBtn" type="button" class="btn btn-secondary">Copy Full Card</button>
-          <button id="saveFavBtn" type="button" class="btn btn-outline">Save to Device</button>
+          <button id="copyCardBtn" type="button" class="btn btn-secondary">Copïo Llawn y Card</button>
+          <button id="saveFavBtn" type="button" class="btn btn-outline">Mentru i&#x27;r Device</button>
           <span id="actionToast" class="toast-inline" hidden role="status"></span>
         </div>
-        <p class="privacy-sla">100% client-side execution — synthetic names and RFC-2606 @example.com emails never touch any server.</p>
+        <p class="privacy-sla">100% cyflwyniad ar y clien — enwiau synnteg a @example.com RFC-2606 nid ymgysylltu ag unrhyw llys.</p>
 
         <div class="persona-box">
           <div class="persona-head">
@@ -280,7 +280,7 @@
             </div>
           </div>
           <div id="personaFields" class="persona-fields"></div>
-          <h3 style="margin:18px 0 8px;font-size:0.95rem;">Quick Batch (Click Copy to Grab Any Name)</h3>
+          <h3 style="margin:18px 0 8px;font-size:0.95rem;">Batches yn Ddiwedd (Cliw i Wneud Copi ar Un Nesaf)</h3>
           <div id="quickBatchList" class="name-chips-list"></div>
         </div>
       </div>
@@ -375,7 +375,7 @@
 
     <section class="panel-card" aria-label="Saved Personas on This Device">
       <div class="panel-header">
-        <h2>Saved Personas (On This Device)</h2>
+        <h2>Personas wedi&#x27;i Mentri (Ar y Device Hwn)</h2>
         <button id="clearFavBtn" type="button" class="btn-text" hidden>Clear All</button>
       </div>
       <div id="savedFavList" class="history-list"></div>

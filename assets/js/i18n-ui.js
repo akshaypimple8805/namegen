@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const THEME_KEY = "namegen_theme_v1";
+  const THEME_KEY = "namegen_theme_v2";
   const html = document.documentElement;
   const themeBtn = document.getElementById("themeToggleBtn");
   const sunIcon = document.getElementById("themeSunIcon");
@@ -25,7 +25,7 @@
     if (themeBtn) themeBtn.setAttribute("aria-pressed", String(theme === "day"));
   }
 
-  applyTheme(localStorage.getItem(THEME_KEY) || "night");
+  applyTheme(localStorage.getItem(THEME_KEY) || "day");
 
   if (themeBtn) {
     themeBtn.addEventListener("click", () => {

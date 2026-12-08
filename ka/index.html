@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="ka" dir="ltr" data-theme="night">
+<html lang="ka" dir="ltr" data-theme="day">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>NameGen — გენერატორი ფაზო-ფაზო სახელები გენერირება (მجად)</title>
   <meta name="description" content="რანდომი მალე, ქალე &amp; გენდერნეტურ fake names 18+ ქვეყნისა RFC-2606-safe emails, first-last syllable matching &amp; CSV/JSON/SQL export-ით">
-  <meta name="theme-color" content="#070b14">
+  <meta name="theme-color" content="#f8fafc">
   <link rel="canonical" href="https://namegen.maharashtraboardsolutions.net/ka/">
   <link rel="alternate" hreflang="en" href="https://namegen.maharashtraboardsolutions.net/">
   <link rel="alternate" hreflang="es" href="https://namegen.maharashtraboardsolutions.net/es/">
@@ -187,12 +187,12 @@
         <button type="button" class="mode-tab active" data-mode="persona" role="tab">პერსონა &amp; Gender</button>
         <button type="button" class="mode-tab" data-mode="matcher" role="tab">First ↔ Last Matcher</button>
         <button type="button" class="mode-tab" data-mode="bulk" role="tab">მთლიანი CSV / JSON / SQL</button>
-        <button type="button" class="mode-tab" data-mode="username" role="tab">Username / Alias</button>
+        <button type="button" class="mode-tab" data-mode="username" role="tab">მომხმარებლის სახელი / ალიასი</button>
       </div>
 
       <div class="controls-grid">
         <div class="control-group">
-          <label>Gender Filter</label>
+          <label>სქესი</label>
           <div class="seg-group" role="group" aria-label="Gender selector">
             <button type="button" class="seg-btn active" data-gender="any">ყველა</button>
             <button type="button" class="seg-btn" data-gender="male">მამრობითი</button>
@@ -375,7 +375,7 @@
 
     <section class="panel-card" aria-label="Saved Personas on This Device">
       <div class="panel-header">
-        <h2>Saved Personas (On This Device)</h2>
+        <h2>შენახული პერსონები (ეს მოწყობილზე)</h2>
         <button id="clearFavBtn" type="button" class="btn-text" hidden>Clear All</button>
       </div>
       <div id="savedFavList" class="history-list"></div>
@@ -393,8 +393,8 @@
         <h3>1. გენდერბალანსირებული და არა ბინარული სახელის ოptioni</h3>
         <p>ძველი გენერატორები გრაფიკულ აძლევენ ბინარულ აბსუპციისთვის ან დაწყებულ ფორმათთვის. NameGen განყოფილებას ვერified regional arrays Male, Female, და Gender-Neutral pools-ში,leti you switch effortlessly between traditional names, modern surnames, and curated unisex aliases.</p>
 
-        <h3>2. First ↔ Last Name Syllable Balancing Formula</h3>
-        <p>Short 1-syllable surnames like Smith or Sen sound smoother with longer 2–3 syllable first names such as Alexander Smith. Long 3+ syllable family names like Deshmukh pair best with crisp 1–2 syllable given names while avoiding matching ending and starting consonants.</p>
+        <h3>2. პირველი ↔ გვარი სილაბალის ბალანსირება ფორმულა</h3>
+        <p>კვირისმდე ერთი სილაბიანი გვარები, poput Smith-ისა ან Sen-ისა, უფრო სმოხლად ხდიან გრძელ 2–3 სილაბიანი prénom-ებით, მაგალითად Alexander Smith. გრძელ 3+ სილაბიანი გვარები, poput Deshmukh-ი, საუკეთესო შეესაბამება კრიფტი 1–2 სილაბიანი სახელებსთან, ამავე დროს შunning matching ending და starting consonants.</p>
 
         <h3>3. Safe Synthetic Data Standards (RFC 2606 &amp; Anti-Fraud)</h3>
         <p>გ 실제 სხეულის მონაცემები სტეიჯინგი ბაზებში GDPR-ისა დაватარობის წესებს აფრთხილებენ. NameGen მხოლოდ @example.com, @example.org, და 555 ან 90000 ტესტის ნომბრ_blocks-ს გამოვლენს, რათა ავტომატური QA ইმეილი ან SMS არავინ reales პირს არაგონდოს.</p>

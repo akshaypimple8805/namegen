@@ -14,7 +14,7 @@
   "sec1_h3": "1. ဇင်္ကားလုံး နှင့် နယ်ဘာသာအရွယ်အဝေးများ",
   "sec1_p": "လ Lama generator တွေ နယ်ဘာသာ အရွယ်အဝေးကို လက်ခံထားစေစေလို့ သင့်ကို ခန့်မှန်းစေလို့ လေ့လာနိုင်ပါသည်။ NameGen တွေ စတင်ထားသော ရეგიონাল အရွယ်အဝေးကို Male, Female, Gender-Neutral pools တွေအဖြစ် ခွဲထားစေလို့, သင့်သည် convention names, modern surnames, curated unisex aliases တွေအဖြစ် လွတ်လပ်စွာ ပြန်ရွေးစေရန် လေ့လာနိုင်ပါသည်။",
   "sec2_h3": "2. First ↔ Last Name Syllable Balancing Formula",
-  "sec2_p": "Short 1-syllable surnames like Smith or Sen sound smoother with longer 2–3 syllable first names such as Alexander Smith. Long 3+ syllable family names like Deshmukh pair best with crisp 1–2 syllable given names while avoiding matching ending and starting consonants.",
+  "sec2_p": "တိုက်ရွယ်ရန် 1-လက်နက်အနားကိုယ်စားလှယ်များကိုရွေးကောက်ပွဲများကိုပဲလွယ်ယူရန် လွယ်ယူပါသည်။ 2–3လက်နက်အနားကိုယ်စားလှယ်များကနေ (Alexander Smith) လွယ်ယူရန် လွယ်ယူပါသည်။ 3+လက်နက်အနားကိုယ်စားလှယ်များကနေ (Deshmukh) မှတ်တမ်းတွင်ပဲလွယ်ယူရန် 1–2လက်နက်အနားကိုယ်စားလှယ်များကနေ လွယ်ယူပါသည်၊ စတင်စတင်စတင်စတင်စတင်စတင်စတင်စတင်စတင်စတင်စတင်စတင်အောက်ဆုံးလျှောက်မှုကို တစ်ခုမှာပဲ တစ်ခုမှာပဲ စောင့်ရှောက်ပါသည်။",
   "sec3_h3": "3. Safe Synthetic Data Standards (RFC 2606 & Anti-Fraud)",
   "sec3_p": "အသုံးပြုသော အလုပ်ဆောင်မှုအတွက်အနားပေးသော အနိုင်ငံများ၏ priywat data ကို GDPR နှင့် priywat လွတ်လပ်ရules တွက်နားလည်မှု လွန်မည်။ NameGen ကိုယ်ပိုင်စနစ်များအဖြစ် @example.com, @example.org, နှင့် 555 သို့မဟုတ် 90000 test number blocks ကိုယ်ပိုင်စနစ်များအဖြစ် ထုတ်လုပ်မည်။ သို့သော် automated QA email သို့မဟုတ် SMS ကို အနားထောင့်သော အနီးသူကို အလွန်ဆုံး ဆက်သွယ်မှု မဖြစ်မည်။",
   "feat_h2": "Testers, Writers & Privacy Built Key Features",

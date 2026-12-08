@@ -63,7 +63,7 @@
   "btn_generate": "Kukura Ndocha",
   "btn_copy_card": "Kukopisa Full Card",
   "btn_save_fav": "Kusimudzwa neDevice",
-  "privacy_sla": "100% client-side execution — synthetic names and RFC-2606 @example.com emails never touch any server.",
-  "batch_title": "Quick Batch (Click Copy to Grab Any Name)",
-  "saved_title": "Saved Personas (On This Device)"
+  "privacy_sla": "100% chisina-magari — nzvimbo yemakwadi ne-makwadi ya RFC-2606 @example.com havaziviri nemagari.",
+  "batch_title": "Kushema Mabhuku (Kukumbura Kugara) Nzvimbo Yemagari",
+  "saved_title": "Mabhuku Yemagari (Ndini)"
 }
