@@ -1,0 +1,16 @@
+{
+  "name": "NameGen — Random & Fake Name Generator",
+  "short_name": "NameGen",
+  "description": "Free offline-ready random & fake name generator by gender, region, syllable matcher, and CSV/JSON/SQL bulk QA export across 101 languages.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1220'/%3E%3Ccircle cx='32' cy='24' r='10' fill='none' stroke='%2322d3ee' stroke-width='5'/%3E%3Cpath d='M14 52c3-10 33-10 36 0' fill='none' stroke='%2310b981' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}

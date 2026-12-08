@@ -1,0 +1,25 @@
+# NameGen — Free Random & Fake Name Generator by Gender (101 Languages)
+
+> 100% client-side, zero-dependency HTML5/CSS3/Vanilla JS name, alias, and QA test-data generator running locally inside your browser across 101 languages (`/` English + 100 localized folders). Zero tracking, zero sign-ups, and strictly RFC-2606 non-live contact formats (`@example.com`, test phones).
+
+## Core Interactive Modes
+1. **Quick Persona & Gender Card:** Generate realistic Male, Female, or Gender-Neutral / Unisex names across 18+ cultural/country pools (India North/South/West/East, US, UK, Germany, Canada/Quebec, Japan, Korea, Brazil, France, Spain, Arabic, Nigeria, Indonesia) with optional RFC-2606 `@example.com` email, dummy postal/PIN code, non-live test phone format, age/DOB, username, and reproducible Mulberry32 seed lock.
+2. **First ↔ Last Syllable & Rhythm Matcher:** Balance any entered Last Name with rhythmic First Names, or pair any First Name with culturally aligned Surnames.
+3. **Developer Bulk QA Studio (`1–500` Rows):** Generate custom-column QA datasets locally in `TXT`, `CSV`, `JSON`, `SQL INSERT`, or Google Sheets / Excel formula snippets.
+4. **Username & Privacy Alias Forge:** Create clean handles for forums, SaaS signups, and fiction prototypes.
+
+## Primary & Split Tool Pages
+- **Main Flagship (`101` languages):** https://namegen.maharashtraboardsolutions.net/
+- **Indian Fake Name Generator (North/South/West/East + Unisex):** https://namegen.maharashtraboardsolutions.net/indian-fake-name-generator/
+- **Gender-Neutral & Unisex Alias Generator:** https://namegen.maharashtraboardsolutions.net/gender-neutral-name-generator/
+- **First Name Based on Last Name (Syllable Matcher):** https://namegen.maharashtraboardsolutions.net/first-name-by-last-name/
+- **Bulk Fake Data Generator (`TXT`, `CSV`, `JSON`, `SQL`):** https://namegen.maharashtraboardsolutions.net/bulk-fake-data-generator/
+- **US Male Fake Name Generator:** https://namegen.maharashtraboardsolutions.net/us-male-fake-name-generator/
+- **Germany Fake Name Generator (`PLZ` + Male/Female/Unisex):** https://namegen.maharashtraboardsolutions.net/germany-fake-name-generator/
+- **Female Fake Name Generator:** https://namegen.maharashtraboardsolutions.net/female-fake-name-generator/
+- **Tools Directory:** https://namegen.maharashtraboardsolutions.net/tools/
+
+## Safety & Usage Policy
+- Built exclusively for QA software testing, UI mockups, privacy shielding, and fiction writing.
+- Never generates live government IDs (no real SSNs, Aadhaar, PAN, or active credit card CVVs).
+- Official Contact: `marathijosh143@gmail.com` | Developer: Akshay Pimple (https://akshaypimple8805.github.io/)
